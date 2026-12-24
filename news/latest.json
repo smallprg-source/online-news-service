@@ -1,1697 +1,1745 @@
 {
   "version": 1,
-  "updated": "2026-12-24T00:07:55+09:00",
+  "updated": "2026-12-25T00:08:16+09:00",
   "items": [
     {
-      "id": "news-20261224-001",
-      "title": "국민의힘이 소속 의원 109명을 총동원해 전원 필리버스터에 나섭니다.",
-      "summary": "서울경제 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-001",
+      "title": "조희대 탄핵을 둘러싼 여야 대치로 국회 본회의가 멈춰 섰으며, 연말 민생법안 처리도 불투명해졌습니다.",
+      "summary": "아시아경제 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 99,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/011/0004695901",
+      "source_url": "https://n.news.naver.com/mnews/article/277/0005860747",
       "source": {
-        "title": "‘전원 필리버스터’ 나서는 국힘…소속의원 109명 총동원",
-        "url": "https://n.news.naver.com/mnews/article/011/0004695901",
-        "press": "서울경제",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "국민의힘이 소속 의원 109명을 총동원해 전원 필리버스터에 나섭니다."
-    },
-    {
-      "id": "news-20261224-002",
-      "title": "이 대통령은 장병의 생명과 안전을 지키는 것이 국가의 가장 중요한 책무라고 강조했습니다.",
-      "summary": "서울경제 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 98,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/011/0004695897",
-      "source": {
-        "title": "李대통령 “장병 생명·안전 지키는 게 국가의 가장 중요한 책무”",
-        "url": "https://n.news.naver.com/mnews/article/011/0004695897",
-        "press": "서울경제",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "이 대통령은 장병의 생명과 안전을 지키는 것이 국가의 가장 중요한 책무라고 강조했습니다."
-    },
-    {
-      "id": "news-20261224-003",
-      "title": "이 대통령은 대립과 양극화가 심해지는 상황을 우려하며 서로 다른 생각을 모아야 더 단단한 나라가 된다고 밝혔습니다.",
-      "summary": "디지털타임스 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 97,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/029/0003066035",
-      "source": {
-        "title": "李대통령 “대립·양극화 그늘 짙어져…다른 생각 모일수록 단단한 나라 돼야”",
-        "url": "https://n.news.naver.com/mnews/article/029/0003066035",
-        "press": "디지털타임스",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "이 대통령은 대립과 양극화가 심해지는 상황을 우려하며 서로 다른 생각을 모아야 더 단단한 나라가 된다고 밝혔습니다."
-    },
-    {
-      "id": "news-20261224-004",
-      "title": "한국은행 이전 계획을 두고 야당은 김민석 지역구와 관련된 결정이라며 산업은행과 금융감독원이 이전 대상에서 빠진 이유를 문제 삼았습니다.",
-      "summary": "중앙일보 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 96,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/025/0003574737",
-      "source": {
-        "title": "한국은행 이전에 野 “김민석 지역구라 산은·금감원은 빠졌나”",
-        "url": "https://n.news.naver.com/mnews/article/025/0003574737",
-        "press": "중앙일보",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "한국은행 이전 계획을 두고 야당은 김민석 지역구와 관련된 결정이라며 산업은행과 금융감독원이 이전 대상에서 빠진 이유를 문제 삼았습니다."
-    },
-    {
-      "id": "news-20261224-005",
-      "title": "한국은행의 세종 이전 추진에 총파업설까지 제기되면서 정부의 부담이 커지고 있습니다.",
-      "summary": "MBC | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 95,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/214/0001544013",
-      "source": {
-        "title": "\"한국은행 세종으로 간다\"‥총파업설 나오는 한은‥정부에 부담?[맞수다]",
-        "url": "https://n.news.naver.com/mnews/article/214/0001544013",
-        "press": "MBC",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "한국은행의 세종 이전 추진에 총파업설까지 제기되면서 정부의 부담이 커지고 있습니다."
-    },
-    {
-      "id": "news-20261224-006",
-      "title": "친청계가 최민희 징계에 반발하며 이를 정치적 사망선고라고 비판하고, 다음 징계 대상이 정청래인지 의문을 제기했습니다.",
-      "summary": "TV조선 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 94,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/448/0000659219",
-      "source": {
-        "title": "친청계, '최민희 징계'에 반발 \"정치적 사망선고…다음은 정청래냐\"",
-        "url": "https://n.news.naver.com/mnews/article/448/0000659219",
-        "press": "TV조선",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "친청계가 최민희 징계에 반발하며 이를 정치적 사망선고라고 비판하고, 다음 징계 대상이 정청래인지 의문을 제기했습니다."
-    },
-    {
-      "id": "news-20261224-007",
-      "title": "정의당은 민주당에 대법원장 탄핵 철회를 요구하며 탄핵을 통해 지키려는 것이 무엇인지 비판했습니다.",
-      "summary": "미디어오늘 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 93,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/006/0000139406",
-      "source": {
-        "title": "정의당 \"민주당, 대법원장 탄핵철회하라…지키려는게 뭐냐\" 진보정당 중 유일",
-        "url": "https://n.news.naver.com/mnews/article/006/0000139406",
-        "press": "미디어오늘",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "정의당은 민주당에 대법원장 탄핵 철회를 요구하며 탄핵을 통해 지키려는 것이 무엇인지 비판했습니다."
-    },
-    {
-      "id": "news-20261224-008",
-      "title": "민주당은 대학생 집회와 관련해 겸허한 자세로 대화에 나설 준비가 돼 있다며 학생들의 의견을 기다리겠다고 밝혔습니다.",
-      "summary": "YTN | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 92,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/052/0002451090",
-      "source": {
-        "title": "민주, 대학생 집회에 \"겸허한 자세로 대화 기다릴 것\"",
-        "url": "https://n.news.naver.com/mnews/article/052/0002451090",
-        "press": "YTN",
-        "published_at": "",
-        "source": "naver",
-        "category": "정치"
-      },
-      "ai_summary": "민주당은 대학생 집회와 관련해 겸허한 자세로 대화에 나설 준비가 돼 있다며 학생들의 의견을 기다리겠다고 밝혔습니다."
-    },
-    {
-      "id": "news-20261224-009",
-      "title": "제주 서귀포시 남원읍·성산읍·표선면이 특별재난지역으로 선포됐습니다.",
-      "summary": "아시아경제 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 91,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/277/0005860349",
-      "source": {
-        "title": "제주 서귀포 남원·성산·표선 특별재난지역 선포",
-        "url": "https://n.news.naver.com/mnews/article/277/0005860349",
+        "title": "曺 탄핵 여야 대치에 멈춰 선 본회의…연말 민생법안 처리 불투명",
+        "url": "https://n.news.naver.com/mnews/article/277/0005860747",
         "press": "아시아경제",
         "published_at": "",
         "source": "naver",
         "category": "정치"
       },
-      "ai_summary": "제주 서귀포시 남원읍·성산읍·표선면이 특별재난지역으로 선포됐습니다."
+      "ai_summary": "조희대 탄핵을 둘러싼 여야 대치로 국회 본회의가 멈춰 섰으며, 연말 민생법안 처리도 불투명해졌습니다."
     },
     {
-      "id": "news-20261224-010",
-      "title": "장동혁은 법정에서 한동훈이 정치를 해서는 안 된다고 주장했습니다. 한동훈 측은 가족 문제를 이유로 징계하는 것은 연좌제라고 반박했습니다.",
-      "summary": "주간조선 | 28분전 | 정치",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-002",
+      "title": "배현진 의원에 대한 당원권 정지 징계가 무효가 되면서 장동혁 대표의 정치적 부담이 커졌습니다.",
+      "summary": "서울경제 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 90,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 98,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/053/0000064104",
+      "source_url": "https://n.news.naver.com/mnews/article/011/0004696361",
       "source": {
-        "title": "법정 선 장동혁 \"한동훈 정치해선 안 돼\"…韓측 \"가족 일로 징계는 연좌제\"",
-        "url": "https://n.news.naver.com/mnews/article/053/0000064104",
-        "press": "주간조선",
-        "published_at": "28분전",
+        "title": "배현진 ‘당원권 정지’ 무효…수세 몰린 장동혁",
+        "url": "https://n.news.naver.com/mnews/article/011/0004696361",
+        "press": "서울경제",
+        "published_at": "",
         "source": "naver",
         "category": "정치"
       },
-      "ai_summary": "장동혁은 법정에서 한동훈이 정치를 해서는 안 된다고 주장했습니다. 한동훈 측은 가족 문제를 이유로 징계하는 것은 연좌제라고 반박했습니다."
+      "ai_summary": "배현진 의원에 대한 당원권 정지 징계가 무효가 되면서 장동혁 대표의 정치적 부담이 커졌습니다."
     },
     {
-      "id": "news-20261224-011",
-      "title": "예금보험공사 노조는 지방 이전이 금융안정망을 훼손한다며 강하게 반발하고 법적 대응도 불사하겠다고 밝혔습니다.",
-      "summary": "디지털데일리 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-003",
+      "title": "김혜경 여사가 서울대 어린이병원을 방문해 어린이들의 건강과 쾌유를 기원하며 응원의 마음을 전했습니다.",
+      "summary": "뉴시스 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 89,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 97,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/138/0002253161",
+      "source_url": "https://n.news.naver.com/mnews/article/003/0014406267",
       "source": {
-        "title": "예보 노조 “지방 이전은 금융안정망 파괴…법적 대응 불사”",
-        "url": "https://n.news.naver.com/mnews/article/138/0002253161",
-        "press": "디지털데일리",
+        "title": "김혜경 여사, 서울대 어린이병원 방문…\"마음껏 뛰어놀 날 두 손 모아 응원\"",
+        "url": "https://n.news.naver.com/mnews/article/003/0014406267",
+        "press": "뉴시스",
         "published_at": "",
         "source": "naver",
-        "category": "경제"
+        "category": "정치"
       },
-      "ai_summary": "예금보험공사 노조는 지방 이전이 금융안정망을 훼손한다며 강하게 반발하고 법적 대응도 불사하겠다고 밝혔습니다."
+      "ai_summary": "김혜경 여사가 서울대 어린이병원을 방문해 어린이들의 건강과 쾌유를 기원하며 응원의 마음을 전했습니다."
     },
     {
-      "id": "news-20261224-012",
-      "title": "일본의 1인당 GDP가 한국을 6달러 차이로 앞서며 3년 만에 순위가 역전됐습니다.",
-      "summary": "파이낸셜뉴스 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-004",
+      "title": "조희대 탄핵에 대해 응답자의 56%는 기각돼야 한다고 답했고, 31%는 인용돼야 한다고 답했습니다.",
+      "summary": "한겨레 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 88,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 96,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/014/0005623498",
+      "source_url": "https://n.news.naver.com/mnews/article/028/0002838378",
       "source": {
-        "title": "단 6달러에 갈렸다..日 1인당 GDP, 3년 만에 韓 추월",
-        "url": "https://n.news.naver.com/mnews/article/014/0005623498",
-        "press": "파이낸셜뉴스",
+        "title": "조희대 탄핵 “기각돼야” 56%, “인용돼야” 31% [NBS]",
+        "url": "https://n.news.naver.com/mnews/article/028/0002838378",
+        "press": "한겨레",
         "published_at": "",
         "source": "naver",
-        "category": "경제"
+        "category": "정치"
       },
-      "ai_summary": "일본의 1인당 GDP가 한국을 6달러 차이로 앞서며 3년 만에 순위가 역전됐습니다."
+      "ai_summary": "조희대 탄핵에 대해 응답자의 56%는 기각돼야 한다고 답했고, 31%는 인용돼야 한다고 답했습니다."
     },
     {
-      "id": "news-20261224-013",
-      "title": "경주 외동2산업단지의 노후시설 개선을 위해 2030년까지 총 194억 원이 투입됩니다.",
-      "summary": "국민일보 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-005",
+      "title": "홍익표가 여명학교를 방문해 탈북 청소년과 교직원들을 격려했습니다.",
+      "summary": "YTN | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 87,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 95,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/005/0001893066",
+      "source_url": "https://n.news.naver.com/mnews/article/052/0002451538",
       "source": {
-        "title": "경주 외동2산단 노후시설 개선…2030년까지 194억 투입",
-        "url": "https://n.news.naver.com/mnews/article/005/0001893066",
-        "press": "국민일보",
+        "title": "홍익표, 여명학교 방문...탈북 청소년·교직원 격려",
+        "url": "https://n.news.naver.com/mnews/article/052/0002451538",
+        "press": "YTN",
         "published_at": "",
         "source": "naver",
-        "category": "경제"
+        "category": "정치"
       },
-      "ai_summary": "경주 외동2산업단지의 노후시설 개선을 위해 2030년까지 총 194억 원이 투입됩니다."
+      "ai_summary": "홍익표가 여명학교를 방문해 탈북 청소년과 교직원들을 격려했습니다."
     },
     {
-      "id": "news-20261224-014",
-      "title": "여당이 공공건설 분야의 불공정 관행을 개선하기 위한 협약을 체결했습니다. 공사대금은 30일 이내에 지급하도록 하는 내용이 포함됐습니다.",
-      "summary": "연합뉴스 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-006",
+      "title": "이 대통령은 기득권의 저항을 두려워하지 말고 흔들림 없이 정책을 추진하라고 강조했습니다.",
+      "summary": "YTN | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 86,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 94,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/001/0016516336",
+      "source_url": "https://n.news.naver.com/mnews/article/052/0002451470",
       "source": {
-        "title": "與, 공공건설 불공정 관행 개선 협약…공사대금 30일 내 지급",
-        "url": "https://n.news.naver.com/mnews/article/001/0016516336",
+        "title": "이 대통령 \"기득권 저항에 주저 말고 꿋꿋이 정책 추진\"",
+        "url": "https://n.news.naver.com/mnews/article/052/0002451470",
+        "press": "YTN",
+        "published_at": "",
+        "source": "naver",
+        "category": "정치"
+      },
+      "ai_summary": "이 대통령은 기득권의 저항을 두려워하지 말고 흔들림 없이 정책을 추진하라고 강조했습니다."
+    },
+    {
+      "id": "news-20261225-007",
+      "title": "이 대통령은 공공기관이 개별적인 이해관계를 넘어 국가 발전에 동참해야 한다고 강조했습니다.",
+      "summary": "연합뉴스 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 93,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/001/0016519275",
+      "source": {
+        "title": "李대통령 \"공공기관, 개별 이해관계 넘어 국가 발전에 동참해야\"",
+        "url": "https://n.news.naver.com/mnews/article/001/0016519275",
         "press": "연합뉴스",
         "published_at": "",
         "source": "naver",
-        "category": "경제"
+        "category": "정치"
       },
-      "ai_summary": "여당이 공공건설 분야의 불공정 관행을 개선하기 위한 협약을 체결했습니다. 공사대금은 30일 이내에 지급하도록 하는 내용이 포함됐습니다."
+      "ai_summary": "이 대통령은 공공기관이 개별적인 이해관계를 넘어 국가 발전에 동참해야 한다고 강조했습니다."
     },
     {
-      "id": "news-20261224-015",
-      "title": "소상공인들이 직접 정책을 만들기 위한 소소정책협의회를 출범시켰습니다.",
-      "summary": "한국일보 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-008",
+      "title": "김의겸은 대학생 집회의 배경에 조희대 탄핵뿐 아니라 민주당에 대한 부정적인 정서가 누적된 문제가 있다고 주장했습니다.",
+      "summary": "MBC | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 92,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/214/0001544219",
+      "source": {
+        "title": "김의겸, 대학생 집회에 \"조희대는 핑계‥'민주당 싫다' 정서 축적\"",
+        "url": "https://n.news.naver.com/mnews/article/214/0001544219",
+        "press": "MBC",
+        "published_at": "",
+        "source": "naver",
+        "category": "정치"
+      },
+      "ai_summary": "김의겸은 대학생 집회의 배경에 조희대 탄핵뿐 아니라 민주당에 대한 부정적인 정서가 누적된 문제가 있다고 주장했습니다."
+    },
+    {
+      "id": "news-20261225-009",
+      "title": "임웅순은 루비오 미국 국무장관과의 통화에서 한국의 대미 무역흑자가 불공정 무역관행에 해당하지 않는다고 해명했습니다.",
+      "summary": "파이낸셜뉴스 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 91,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/014/0005624114",
+      "source": {
+        "title": "\"대미흑자는 불공정 무역관행 아냐\"..임웅순, 루비오 美국무장관과 통화서 해명",
+        "url": "https://n.news.naver.com/mnews/article/014/0005624114",
+        "press": "파이낸셜뉴스",
+        "published_at": "",
+        "source": "naver",
+        "category": "정치"
+      },
+      "ai_summary": "임웅순은 루비오 미국 국무장관과의 통화에서 한국의 대미 무역흑자가 불공정 무역관행에 해당하지 않는다고 해명했습니다."
+    },
+    {
+      "id": "news-20261225-010",
+      "title": "국민의힘에서는 심판이 시작되면 여론을 환기할 수 있다는 의견과 당이 신뢰를 잃은 것이 근본적인 문제라는 의견이 엇갈리고 있습니다.",
+      "summary": "국민일보 | 54분전 | 정치",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 90,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/005/0001893349",
+      "source": {
+        "title": "與 “심판 시작되면 여론 환기” vs “당 신뢰 잃은 게 문제” 분분",
+        "url": "https://n.news.naver.com/mnews/article/005/0001893349",
+        "press": "국민일보",
+        "published_at": "54분전",
+        "source": "naver",
+        "category": "정치"
+      },
+      "ai_summary": "국민의힘에서는 심판이 시작되면 여론을 환기할 수 있다는 의견과 당이 신뢰를 잃은 것이 근본적인 문제라는 의견이 엇갈리고 있습니다."
+    },
+    {
+      "id": "news-20261225-011",
+      "title": "국민연금이 국내 주식 투자 확대 조치의 연장 여부를 검토하고 있으며, 정은경은 시장 상황을 모니터링하고 있다고 밝혔습니다.",
+      "summary": "머니투데이 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 89,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/008/0005460128",
+      "source": {
+        "title": "국민연금, 국내주식 확대 연장 여부 검토…정은경 \"시장 상황 모니터링\"",
+        "url": "https://n.news.naver.com/mnews/article/008/0005460128",
+        "press": "머니투데이",
+        "published_at": "",
+        "source": "naver",
+        "category": "경제"
+      },
+      "ai_summary": "국민연금이 국내 주식 투자 확대 조치의 연장 여부를 검토하고 있으며, 정은경은 시장 상황을 모니터링하고 있다고 밝혔습니다."
+    },
+    {
+      "id": "news-20261225-012",
+      "title": "강태영 NH농협은행장이 차기 행장 최종 후보로 선정되면서 연임이 사실상 확정됐습니다.",
+      "summary": "헤럴드경제 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 88,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/016/0002741309",
+      "source": {
+        "title": "강태영 NH농협은행장 연임 사실상 확정…차기 행장 최종 후보 선정",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741309",
+        "press": "헤럴드경제",
+        "published_at": "",
+        "source": "naver",
+        "category": "경제"
+      },
+      "ai_summary": "강태영 NH농협은행장이 차기 행장 최종 후보로 선정되면서 연임이 사실상 확정됐습니다."
+    },
+    {
+      "id": "news-20261225-013",
+      "title": "한국은행 노조원 약 1000명이 삭발과 청와대 행진에 나서며 중앙은행 독립 수호를 위한 투쟁을 벌이고 있습니다.",
+      "summary": "세계일보 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 87,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/022/0004185443",
+      "source": {
+        "title": "삭발에 청와대 행진까지…한은 노조 1000명 “중앙은행 독립 수호” 총력전 [밀착취재]",
+        "url": "https://n.news.naver.com/mnews/article/022/0004185443",
+        "press": "세계일보",
+        "published_at": "",
+        "source": "naver",
+        "category": "경제"
+      },
+      "ai_summary": "한국은행 노조원 약 1000명이 삭발과 청와대 행진에 나서며 중앙은행 독립 수호를 위한 투쟁을 벌이고 있습니다."
+    },
+    {
+      "id": "news-20261225-014",
+      "title": "김영준 쿠팡파이낸셜 대표가 사람을 살리는 금융을 주제로 한 캠페인에 동참했습니다.",
+      "summary": "헤럴드경제 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 86,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/016/0002741523",
+      "source": {
+        "title": "김영준 쿠팡파이낸셜 대표, ‘사람 살리는 금융’ 캠페인 동참",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741523",
+        "press": "헤럴드경제",
+        "published_at": "",
+        "source": "naver",
+        "category": "경제"
+      },
+      "ai_summary": "김영준 쿠팡파이낸셜 대표가 사람을 살리는 금융을 주제로 한 캠페인에 동참했습니다."
+    },
+    {
+      "id": "news-20261225-015",
+      "title": "SK하이닉스가 글로벌 자산운용사에 100억 달러 규모의 AI·반도체 투자를 맡기기로 했습니다.",
+      "summary": "헤럴드경제 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 85,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/469/0000973284",
+      "source_url": "https://n.news.naver.com/mnews/article/016/0002741238",
       "source": {
-        "title": "\"사장님이 직접 정책 만든다\" 소상공인 뭉친 '소소정책협의회' 출범",
-        "url": "https://n.news.naver.com/mnews/article/469/0000973284",
-        "press": "한국일보",
+        "title": "SK하이닉스, 글로벌 자산운용사에 100억달러 AI·반도체 투자 맡긴다",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741238",
+        "press": "헤럴드경제",
         "published_at": "",
         "source": "naver",
         "category": "경제"
       },
-      "ai_summary": "소상공인들이 직접 정책을 만들기 위한 소소정책협의회를 출범시켰습니다."
+      "ai_summary": "SK하이닉스가 글로벌 자산운용사에 100억 달러 규모의 AI·반도체 투자를 맡기기로 했습니다."
     },
     {
-      "id": "news-20261224-016",
-      "title": "이창용은 공공기관 분산 이전이 정치적으로는 표를 얻을 수 있지만 국가적으로는 큰 손실을 초래할 수 있다고 우려했습니다.",
-      "summary": "TV조선 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-016",
+      "title": "농협중앙회의 지방 이전 추진에 농업계가 반발하며 이전 계획을 철회하라고 요구하고 있습니다.",
+      "summary": "KBS | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 84,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/448/0000659277",
+      "source_url": "https://n.news.naver.com/mnews/article/056/0012319859",
       "source": {
-        "title": "이창용 \"공공기관 분산 이전, 표 얻을지 몰라도 국가적 손실 커\"",
-        "url": "https://n.news.naver.com/mnews/article/448/0000659277",
-        "press": "TV조선",
+        "title": "농협중앙회 지방 이전 추진에 농업계 반발… “이전 계획 철회하라”",
+        "url": "https://n.news.naver.com/mnews/article/056/0012319859",
+        "press": "KBS",
         "published_at": "",
         "source": "naver",
         "category": "경제"
       },
-      "ai_summary": "이창용은 공공기관 분산 이전이 정치적으로는 표를 얻을 수 있지만 국가적으로는 큰 손실을 초래할 수 있다고 우려했습니다."
+      "ai_summary": "농협중앙회의 지방 이전 추진에 농업계가 반발하며 이전 계획을 철회하라고 요구하고 있습니다."
     },
     {
-      "id": "news-20261224-017",
-      "title": "한국은행은 세종으로 이전하고 산업은행·수출입은행·기업은행 등 3대 국책은행은 서울에 남는 계획이 제시됐습니다.",
-      "summary": "시사저널 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-017",
+      "title": "하나금융이 3총괄 체제를 도입하고 이호성 행장을 지주 부회장 겸 시너지총괄로 선임합니다.",
+      "summary": "매일경제 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 83,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/586/0000144937",
+      "source_url": "https://n.news.naver.com/mnews/article/009/0005782084",
       "source": {
-        "title": "한은, 세종으로…3대 국책은행은 서울 잔류",
-        "url": "https://n.news.naver.com/mnews/article/586/0000144937",
-        "press": "시사저널",
-        "published_at": "",
-        "source": "naver",
-        "category": "경제"
-      },
-      "ai_summary": "한국은행은 세종으로 이전하고 산업은행·수출입은행·기업은행 등 3대 국책은행은 서울에 남는 계획이 제시됐습니다."
-    },
-    {
-      "id": "news-20261224-018",
-      "title": "결혼 건수가 3개월 연속 감소했습니다. 혼인지원금 발표가 결혼 시기를 조정하는 데 영향을 미쳤다는 분석이 제기됐습니다.",
-      "summary": "조선일보 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 82,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/023/0004017100",
-      "source": {
-        "title": "결혼 석 달째 감소… 혼인지원금 발표 영향",
-        "url": "https://n.news.naver.com/mnews/article/023/0004017100",
-        "press": "조선일보",
-        "published_at": "",
-        "source": "naver",
-        "category": "경제"
-      },
-      "ai_summary": "결혼 건수가 3개월 연속 감소했습니다. 혼인지원금 발표가 결혼 시기를 조정하는 데 영향을 미쳤다는 분석이 제기됐습니다."
-    },
-    {
-      "id": "news-20261224-019",
-      "title": "삼양식품이 중국 자싱공장을 준공해 연간 11억 개 규모의 불닭볶음면 생산에 나섭니다.",
-      "summary": "매일경제 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 81,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/009/0005782020",
-      "source": {
-        "title": "중국서 불닭볶음면 年 11억개 생산…삼양식품 자싱공장 준공",
-        "url": "https://n.news.naver.com/mnews/article/009/0005782020",
+        "title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+        "url": "https://n.news.naver.com/mnews/article/009/0005782084",
         "press": "매일경제",
         "published_at": "",
         "source": "naver",
         "category": "경제"
       },
-      "ai_summary": "삼양식품이 중국 자싱공장을 준공해 연간 11억 개 규모의 불닭볶음면 생산에 나섭니다."
+      "ai_summary": "하나금융이 3총괄 체제를 도입하고 이호성 행장을 지주 부회장 겸 시너지총괄로 선임합니다."
     },
     {
-      "id": "news-20261224-020",
-      "title": "어린 나이에 막대한 주식재산을 보유한 사례가 주목받고 있습니다. 3세는 145억 원, 13세는 308억 원의 주식재산을 보유한 것으로 소개됐습니다.",
-      "summary": "서울경제 | 48분전 | 경제",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-018",
+      "title": "은행연합회 해킹사고로 대출모집인 약 5만9000명의 개인정보가 유출됐습니다.",
+      "summary": "매일경제 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 80,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 82,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/011/0004696111",
+      "source_url": "https://n.news.naver.com/mnews/article/009/0005782253",
       "source": {
-        "title": "태어났을 뿐인데 ‘떼부자’ 됐다…주식재산 3세에 145억, 13세에 308억 누구?",
-        "url": "https://n.news.naver.com/mnews/article/011/0004696111",
-        "press": "서울경제",
-        "published_at": "48분전",
+        "title": "은행연합회 해킹사고…대출모집인 5만9000명 정보 유출",
+        "url": "https://n.news.naver.com/mnews/article/009/0005782253",
+        "press": "매일경제",
+        "published_at": "",
         "source": "naver",
         "category": "경제"
       },
-      "ai_summary": "어린 나이에 막대한 주식재산을 보유한 사례가 주목받고 있습니다. 3세는 145억 원, 13세는 308억 원의 주식재산을 보유한 것으로 소개됐습니다."
+      "ai_summary": "은행연합회 해킹사고로 대출모집인 약 5만9000명의 개인정보가 유출됐습니다."
     },
     {
-      "id": "news-20261224-021",
-      "title": "국회 앞에 모인 대학생과 시민 8500명이 오후 11시 행사를 종료할 예정이라고 밝혔습니다.",
-      "summary": "이데일리 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-019",
+      "title": "DL이앤씨 노조가 이해욱 회장을 상대로 오는 28일 고소장을 제출할 예정입니다.",
+      "summary": "조선일보 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 81,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/023/0004017386",
+      "source": {
+        "title": "DL이앤씨 노조, 28일 이해욱 회장 고소장 제출",
+        "url": "https://n.news.naver.com/mnews/article/023/0004017386",
+        "press": "조선일보",
+        "published_at": "",
+        "source": "naver",
+        "category": "경제"
+      },
+      "ai_summary": "DL이앤씨 노조가 이해욱 회장을 상대로 오는 28일 고소장을 제출할 예정입니다."
+    },
+    {
+      "id": "news-20261225-020",
+      "title": "반포124 청약에서 자녀가 2명인 가구와 청약 가점이 낮은 신청자들이 당첨 가능성을 높일 수 있는 전략을 소개합니다.",
+      "summary": "중앙일보 | 경제",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 80,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/025/0003574873",
+      "source": {
+        "title": "“2자녀·저가점자, 여기 넣어라” 반포124 ‘30억 로또’ 맞는 전략",
+        "url": "https://n.news.naver.com/mnews/article/025/0003574873",
+        "press": "중앙일보",
+        "published_at": "",
+        "source": "naver",
+        "category": "경제"
+      },
+      "ai_summary": "반포124 청약에서 자녀가 2명인 가구와 청약 가점이 낮은 신청자들이 당첨 가능성을 높일 수 있는 전략을 소개합니다."
+    },
+    {
+      "id": "news-20261225-021",
+      "title": "동백림 사건으로 유죄 판결을 받았던 작곡가 윤이상이 59년 만에 재심에서 무죄를 선고받았습니다. 재심에서는 불법 구금과 가혹행위 등이 인정됐습니다.",
+      "summary": "아시아경제 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 79,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/018/0006430294",
+      "source_url": "https://n.news.naver.com/mnews/article/277/0005860872",
       "source": {
-        "title": "[속보]국회 앞 대학생 및 시민 8500명…\"오후 11시에 행사 종료\"",
-        "url": "https://n.news.naver.com/mnews/article/018/0006430294",
-        "press": "이데일리",
+        "title": "'동백림 사건' 윤이상 작곡가, 59년 만에 재심서 무죄…“불법 구금·가혹행위”",
+        "url": "https://n.news.naver.com/mnews/article/277/0005860872",
+        "press": "아시아경제",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "국회 앞에 모인 대학생과 시민 8500명이 오후 11시 행사를 종료할 예정이라고 밝혔습니다."
+      "ai_summary": "동백림 사건으로 유죄 판결을 받았던 작곡가 윤이상이 59년 만에 재심에서 무죄를 선고받았습니다. 재심에서는 불법 구금과 가혹행위 등이 인정됐습니다."
     },
     {
-      "id": "news-20261224-022",
-      "title": "충남 서천에서 규모 3.6의 지진이 발생해 중앙재난안전대책본부가 가동됐습니다. 이후 여진이 6차례 발생했습니다.",
-      "summary": "동아일보 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-022",
+      "title": "노태악 전 선관위원장이 외유성 출장 의혹과 관련해 피의자 신분으로 출석했습니다.",
+      "summary": "SBS | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 78,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/020/0003771889",
+      "source_url": "https://n.news.naver.com/mnews/article/055/0001412866",
       "source": {
-        "title": "충남 서천 규모 3.6 지진에 중대본 가동…여진 6차례",
-        "url": "https://n.news.naver.com/mnews/article/020/0003771889",
-        "press": "동아일보",
+        "title": "노태악 전 선관위원장, 피의자 출석…'외유성 출장 의혹'",
+        "url": "https://n.news.naver.com/mnews/article/055/0001412866",
+        "press": "SBS",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "충남 서천에서 규모 3.6의 지진이 발생해 중앙재난안전대책본부가 가동됐습니다. 이후 여진이 6차례 발생했습니다."
+      "ai_summary": "노태악 전 선관위원장이 외유성 출장 의혹과 관련해 피의자 신분으로 출석했습니다."
     },
     {
-      "id": "news-20261224-023",
-      "title": "조희대 탄핵심판과 관련해 국회가 전·현직 대법관 등을 포함한 30여 명을 증인으로 신청했습니다.",
-      "summary": "부산일보 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-023",
+      "title": "최태원과 노소영의 9440억 원 재산분할을 둘러싼 재상고심 선고가 예정돼 있어 9년간 이어진 소송의 종결 여부가 주목됩니다.",
+      "summary": "조선비즈 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 77,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/082/0001413240",
+      "source_url": "https://n.news.naver.com/mnews/article/366/0001213757",
       "source": {
-        "title": "‘조 탄핵심판’ 국회, 전·현직 대법관 등 증인 30여 명 신청",
-        "url": "https://n.news.naver.com/mnews/article/082/0001413240",
-        "press": "부산일보",
+        "title": "최태원·노소영 ‘9440억 재산분할’ 재상고심 오늘 선고… 9년 소송 끝날까",
+        "url": "https://n.news.naver.com/mnews/article/366/0001213757",
+        "press": "조선비즈",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "조희대 탄핵심판과 관련해 국회가 전·현직 대법관 등을 포함한 30여 명을 증인으로 신청했습니다."
+      "ai_summary": "최태원과 노소영의 9440억 원 재산분할을 둘러싼 재상고심 선고가 예정돼 있어 9년간 이어진 소송의 종결 여부가 주목됩니다."
     },
     {
-      "id": "news-20261224-024",
-      "title": "경인선 전 구간 지하화 계획이 국가계획에 최종 반영됐습니다. 127년간 이어진 철도로 인한 도심 단절 문제를 해소할 것으로 기대됩니다.",
-      "summary": "헤럴드경제 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-024",
+      "title": "국회 탄핵소추단은 대법관들이 탄핵 사유를 잘 알고 있기 때문에 증인으로 신청했다고 설명했습니다.",
+      "summary": "YTN | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 76,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/016/0002740677",
+      "source_url": "https://n.news.naver.com/mnews/article/052/0002451018",
       "source": {
-        "title": "경인선 전 구간 지하화, 국가계획 최종 반영… 127년 도심 단절 푼다",
-        "url": "https://n.news.naver.com/mnews/article/016/0002740677",
-        "press": "헤럴드경제",
+        "title": "국회 탄핵소추단 \"대법관, 탄핵 사유 잘 알아 증인신청한 것\"",
+        "url": "https://n.news.naver.com/mnews/article/052/0002451018",
+        "press": "YTN",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "경인선 전 구간 지하화 계획이 국가계획에 최종 반영됐습니다. 127년간 이어진 철도로 인한 도심 단절 문제를 해소할 것으로 기대됩니다."
+      "ai_summary": "국회 탄핵소추단은 대법관들이 탄핵 사유를 잘 알고 있기 때문에 증인으로 신청했다고 설명했습니다."
     },
     {
-      "id": "news-20261224-025",
-      "title": "경기도가 돔구장 유치를 위해 수원·광명과 공동 결의에 나서며 유치전에 총력을 기울이고 있습니다.",
-      "summary": "뉴스1 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-025",
+      "title": "정교유착 혐의로 재판을 받은 통일교 한학자가 항소심에서 징역 2년 4개월을 선고받았습니다.",
+      "summary": "대전일보 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 75,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/421/0009362136",
+      "source_url": "https://n.news.naver.com/mnews/article/656/0000196543",
       "source": {
-        "title": "경기도, 돔구장 유치 총력전…수원·광명과 공동 결의",
-        "url": "https://n.news.naver.com/mnews/article/421/0009362136",
+        "title": "'정교유착' 통일교 한학자, 항소심서 징역 2년 4개월… \"헌법 가치 훼손\"",
+        "url": "https://n.news.naver.com/mnews/article/656/0000196543",
+        "press": "대전일보",
+        "published_at": "",
+        "source": "naver",
+        "category": "사회"
+      },
+      "ai_summary": "정교유착 혐의로 재판을 받은 통일교 한학자가 항소심에서 징역 2년 4개월을 선고받았습니다."
+    },
+    {
+      "id": "news-20261225-026",
+      "title": "전남대학교에서도 학생총회가 성사돼 약 2000명이 모였으며, 조희대 탄핵 문제가 논의됐습니다.",
+      "summary": "시사저널 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 74,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/586/0000145016",
+      "source": {
+        "title": "'5·18 발원지' 전남대도 학생총회 성사…'曺 탄핵 논의' 2000명 집결",
+        "url": "https://n.news.naver.com/mnews/article/586/0000145016",
+        "press": "시사저널",
+        "published_at": "",
+        "source": "naver",
+        "category": "사회"
+      },
+      "ai_summary": "전남대학교에서도 학생총회가 성사돼 약 2000명이 모였으며, 조희대 탄핵 문제가 논의됐습니다."
+    },
+    {
+      "id": "news-20261225-027",
+      "title": "검사비 지급 방식이 의원과 검사기관에 각각 지급하는 형태로 바뀌면서 27년 만에 제도가 개편됩니다.",
+      "summary": "뉴스1 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 73,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/421/0009364248",
+      "source": {
+        "title": "검사비, 의원·검사기관에 따로 지급…27년 만에 제도 개편",
+        "url": "https://n.news.naver.com/mnews/article/421/0009364248",
         "press": "뉴스1",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "경기도가 돔구장 유치를 위해 수원·광명과 공동 결의에 나서며 유치전에 총력을 기울이고 있습니다."
+      "ai_summary": "검사비 지급 방식이 의원과 검사기관에 각각 지급하는 형태로 바뀌면서 27년 만에 제도가 개편됩니다."
     },
     {
-      "id": "news-20261224-026",
-      "title": "헌법재판소가 대법원의 확정판결을 처음으로 취소하며 재판소원을 인용했습니다.",
-      "summary": "파이낸셜뉴스 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 74,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/014/0005623960",
-      "source": {
-        "title": "헌재, 대법 확정판결 취소…재판소원 첫 인용",
-        "url": "https://n.news.naver.com/mnews/article/014/0005623960",
-        "press": "파이낸셜뉴스",
-        "published_at": "",
-        "source": "naver",
-        "category": "사회"
-      },
-      "ai_summary": "헌법재판소가 대법원의 확정판결을 처음으로 취소하며 재판소원을 인용했습니다."
-    },
-    {
-      "id": "news-20261224-027",
-      "title": "산업기술진흥원과 새마을금고중앙회 등 8개 기관의 대구 이전 계획이 추진됩니다. 기업은행 유치는 무산됐습니다.",
-      "summary": "이데일리 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 73,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/018/0006430019",
-      "source": {
-        "title": "산업기술진흥원·새마을금고중앙회 등 8곳 대구로…기업은행 유치는 무산",
-        "url": "https://n.news.naver.com/mnews/article/018/0006430019",
-        "press": "이데일리",
-        "published_at": "",
-        "source": "naver",
-        "category": "사회"
-      },
-      "ai_summary": "산업기술진흥원과 새마을금고중앙회 등 8개 기관의 대구 이전 계획이 추진됩니다. 기업은행 유치는 무산됐습니다."
-    },
-    {
-      "id": "news-20261224-028",
-      "title": "전직 검사장들이 조작기소 특검에 위헌 의견서를 제출했습니다. 헌재 판단이 나오기 전까지 신중하게 수사해야 한다고 요청했습니다.",
-      "summary": "데일리안 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-028",
+      "title": "김건희 양평고속도로 노선 변경 의혹과 관련해 국토부 서기관이 1심에서 무죄를 선고받았습니다.",
+      "summary": "한국경제 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 72,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/119/0003169861",
+      "source_url": "https://n.news.naver.com/mnews/article/015/0005369495",
       "source": {
-        "title": "전직 검사장들, 조작기소 특검에 위헌 의견서…헌재 판단 전 신중한 수사 요청",
-        "url": "https://n.news.naver.com/mnews/article/119/0003169861",
-        "press": "데일리안",
+        "title": "'김건희 양평고속도로 노선변경' 국토부 서기관 1심 무죄",
+        "url": "https://n.news.naver.com/mnews/article/015/0005369495",
+        "press": "한국경제",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "전직 검사장들이 조작기소 특검에 위헌 의견서를 제출했습니다. 헌재 판단이 나오기 전까지 신중하게 수사해야 한다고 요청했습니다."
+      "ai_summary": "김건희 양평고속도로 노선 변경 의혹과 관련해 국토부 서기관이 1심에서 무죄를 선고받았습니다."
     },
     {
-      "id": "news-20261224-029",
-      "title": "서울중앙지법 판사들이 조희대 대법원장 탄핵소추와 직무정지에 대해 깊은 유감을 표명했습니다.",
-      "summary": "문화일보 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-029",
+      "title": "경기북부와 제주에 처음으로 상급종합병원이 지정되면서 전국 상급종합병원은 총 47곳으로 늘어났습니다.",
+      "summary": "연합뉴스 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 71,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/021/0002842202",
+      "source_url": "https://n.news.naver.com/mnews/article/001/0016519630",
       "source": {
-        "title": "서울중앙지법 판사들 “曺탄핵소추·직무정지 깊은 유감”",
-        "url": "https://n.news.naver.com/mnews/article/021/0002842202",
-        "press": "문화일보",
+        "title": "경기북부·제주에 첫 상급종합병원…전국 47곳 지정(종합)",
+        "url": "https://n.news.naver.com/mnews/article/001/0016519630",
+        "press": "연합뉴스",
         "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "서울중앙지법 판사들이 조희대 대법원장 탄핵소추와 직무정지에 대해 깊은 유감을 표명했습니다."
+      "ai_summary": "경기북부와 제주에 처음으로 상급종합병원이 지정되면서 전국 상급종합병원은 총 47곳으로 늘어났습니다."
     },
     {
-      "id": "news-20261224-030",
-      "title": "신촌거리에서 대학생 5000명이 시국선언을 진행한 가운데 집회 이후 남겨진 쓰레기 문제도 관심을 모았습니다.",
-      "summary": "동아일보 | 18분전 | 사회",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-030",
+      "title": "제주 출신 국회의원들과 제주도의회가 공공기관 이전 계획의 재검토를 촉구했습니다.",
+      "summary": "노컷뉴스 | 사회",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 70,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/020/0003772087",
+      "source_url": "https://n.news.naver.com/mnews/article/079/0004223726",
       "source": {
-        "title": "대학생 5000명 시국선언한 신촌거리…그들이 남긴 쓰레기는",
-        "url": "https://n.news.naver.com/mnews/article/020/0003772087",
-        "press": "동아일보",
-        "published_at": "18분전",
+        "title": "제주 출신 국회의원들·도의회, 공공기관 이전 재검토 촉구",
+        "url": "https://n.news.naver.com/mnews/article/079/0004223726",
+        "press": "노컷뉴스",
+        "published_at": "",
         "source": "naver",
         "category": "사회"
       },
-      "ai_summary": "신촌거리에서 대학생 5000명이 시국선언을 진행한 가운데 집회 이후 남겨진 쓰레기 문제도 관심을 모았습니다."
+      "ai_summary": "제주 출신 국회의원들과 제주도의회가 공공기관 이전 계획의 재검토를 촉구했습니다."
     },
     {
-      "id": "news-20261224-031",
-      "title": "KG모빌리티가 렉스턴 출시 25년 만에 처음으로 전동화 모델을 선보입니다. 가격은 4390만 원부터 시작합니다.",
-      "summary": "한겨레 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-031",
+      "title": "성탄절인 25일 전남광주 일부 지역에 눈이 예보되면서 화이트크리스마스 가능성에 관심이 모이고 있습니다.",
+      "summary": "프레시안 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 69,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/028/0002838273",
+      "source_url": "https://n.news.naver.com/mnews/article/002/0002472066",
       "source": {
-        "title": "KG모빌리티, 렉스턴 25년 만에 첫 전동화…4390만원부터",
-        "url": "https://n.news.naver.com/mnews/article/028/0002838273",
-        "press": "한겨레",
+        "title": "전남광주 '화이트크리스마스' 볼수 있을까…25일 일부 눈 예보",
+        "url": "https://n.news.naver.com/mnews/article/002/0002472066",
+        "press": "프레시안",
         "published_at": "",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "KG모빌리티가 렉스턴 출시 25년 만에 처음으로 전동화 모델을 선보입니다. 가격은 4390만 원부터 시작합니다."
+      "ai_summary": "성탄절인 25일 전남광주 일부 지역에 눈이 예보되면서 화이트크리스마스 가능성에 관심이 모이고 있습니다."
     },
     {
-      "id": "news-20261224-032",
-      "title": "성탄절 연휴에 체감온도가 영하 18도까지 떨어지는 강한 한파가 예상됩니다.",
-      "summary": "MBN | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-032",
+      "title": "고려 후기 제작된 구례 천은사 금동불감이 현존하는 불감 가운데 최대 규모로 평가돼 국보로 승격됐습니다.",
+      "summary": "뉴스1 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 68,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/057/0001983888",
+      "source_url": "https://n.news.naver.com/mnews/article/421/0009363019",
       "source": {
-        "title": "산타와 함께 온 한파?…성탄절 연휴, 체감-18도 '극강 추위'",
-        "url": "https://n.news.naver.com/mnews/article/057/0001983888",
+        "title": "고려 후기 '구례 천은사 금동불감' 국보 승격…현존 불감 중 최대 규모",
+        "url": "https://n.news.naver.com/mnews/article/421/0009363019",
+        "press": "뉴스1",
+        "published_at": "",
+        "source": "naver",
+        "category": "생활/문화"
+      },
+      "ai_summary": "고려 후기 제작된 구례 천은사 금동불감이 현존하는 불감 가운데 최대 규모로 평가돼 국보로 승격됐습니다."
+    },
+    {
+      "id": "news-20261225-033",
+      "title": "한국관광공사는 2029년까지 외국인 관광객의 수도권과 지역 방문 비중을 각각 50%로 맞추는 목표를 제시했습니다.",
+      "summary": "문화일보 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 67,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/021/0002842419",
+      "source": {
+        "title": "관광공사 “외국인 관광객 수도권·지역 방문 비중 2029년까지 5대 5로”",
+        "url": "https://n.news.naver.com/mnews/article/021/0002842419",
+        "press": "문화일보",
+        "published_at": "",
+        "source": "naver",
+        "category": "생활/문화"
+      },
+      "ai_summary": "한국관광공사는 2029년까지 외국인 관광객의 수도권과 지역 방문 비중을 각각 50%로 맞추는 목표를 제시했습니다."
+    },
+    {
+      "id": "news-20261225-034",
+      "title": "성탄절 연휴에 강력한 한파가 찾아오고 서해안에는 최대 30cm 이상의 폭설이 예보됐습니다.",
+      "summary": "MBN | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 66,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/057/0001984174",
+      "source": {
+        "title": "성탄절 연휴, 강력한 한파…서해안 최고 30cm↑ 폭설[날씨]",
+        "url": "https://n.news.naver.com/mnews/article/057/0001984174",
         "press": "MBN",
         "published_at": "",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "성탄절 연휴에 체감온도가 영하 18도까지 떨어지는 강한 한파가 예상됩니다."
+      "ai_summary": "성탄절 연휴에 강력한 한파가 찾아오고 서해안에는 최대 30cm 이상의 폭설이 예보됐습니다."
     },
     {
-      "id": "news-20261224-033",
-      "title": "한국음악저작권협회가 관련 규정을 개정해 내년부터 AI 활용곡에도 저작권료를 지급하기로 했습니다.",
+      "id": "news-20261225-035",
+      "title": "성탄 전야 명동에 많은 인파가 모인 가운데 낯선 이웃에게도 따뜻한 환대를 나누자는 목소리가 전해졌습니다.",
       "summary": "KBS | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 67,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/056/0012318691",
-      "source": {
-        "title": "‘AI 활용곡’도 내년부터 저작권료 받는다…음저협, 관련 규정 개정",
-        "url": "https://n.news.naver.com/mnews/article/056/0012318691",
-        "press": "KBS",
-        "published_at": "",
-        "source": "naver",
-        "category": "생활/문화"
-      },
-      "ai_summary": "한국음악저작권협회가 관련 규정을 개정해 내년부터 AI 활용곡에도 저작권료를 지급하기로 했습니다."
-    },
-    {
-      "id": "news-20261224-034",
-      "title": "지방 이전 대상에 포함된 국내 학술단체와 연구기관들이 기관별 특수성을 고려해 이전 계획을 재검토해 달라고 요구했습니다.",
-      "summary": "이데일리 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 66,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/018/0006430146",
-      "source": {
-        "title": "지방이전 대상 국내 학술단체·연구기관 반발 “특수성 고려해 재검토해야”",
-        "url": "https://n.news.naver.com/mnews/article/018/0006430146",
-        "press": "이데일리",
-        "published_at": "",
-        "source": "naver",
-        "category": "생활/문화"
-      },
-      "ai_summary": "지방 이전 대상에 포함된 국내 학술단체와 연구기관들이 기관별 특수성을 고려해 이전 계획을 재검토해 달라고 요구했습니다."
-    },
-    {
-      "id": "news-20261224-035",
-      "title": "국내 출판사 최소 20곳 이상이 AI 학습용으로 도서를 대량 공급한 것으로 추정된다는 주장이 제기됐습니다.",
-      "summary": "KBS | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 65,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/056/0012318955",
+      "source_url": "https://n.news.naver.com/mnews/article/056/0012319900",
       "source": {
-        "title": "“국내 출판사 최소 20곳 이상 AI 학습용 도서 대량 공급 추정”",
-        "url": "https://n.news.naver.com/mnews/article/056/0012318955",
+        "title": "성탄 전야 북적이는 명동…“낯선 이웃에게도 따뜻한 환대를”",
+        "url": "https://n.news.naver.com/mnews/article/056/0012319900",
         "press": "KBS",
         "published_at": "",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "국내 출판사 최소 20곳 이상이 AI 학습용으로 도서를 대량 공급한 것으로 추정된다는 주장이 제기됐습니다."
+      "ai_summary": "성탄 전야 명동에 많은 인파가 모인 가운데 낯선 이웃에게도 따뜻한 환대를 나누자는 목소리가 전해졌습니다."
     },
     {
-      "id": "news-20261224-036",
-      "title": "문화체육관광부가 국악계 성비위에 대한 무관용 원칙을 명문화했습니다. 징계위원회에는 비국악계 인사도 참여하도록 했습니다.",
-      "summary": "한겨레 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-036",
+      "title": "아침 공복에 두부구이와 삶은 달걀 중 어떤 음식이 혈당 관리와 뱃살 감량에 도움이 되는지 비교합니다.",
+      "summary": "코메디닷컴 | 16분전 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 64,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/028/0002838224",
+      "source_url": "https://n.news.naver.com/mnews/article/296/0000109056",
       "source": {
-        "title": "문체부, 국악계 성비위 ‘무관용 원칙’ 명문화…징계위 비국악계 인사 참여",
-        "url": "https://n.news.naver.com/mnews/article/028/0002838224",
-        "press": "한겨레",
-        "published_at": "",
+        "title": "아침 공복에 두부구이 vs 삶은 달걀… 혈당 잡고 뱃살 빼려면?",
+        "url": "https://n.news.naver.com/mnews/article/296/0000109056",
+        "press": "코메디닷컴",
+        "published_at": "16분전",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "문화체육관광부가 국악계 성비위에 대한 무관용 원칙을 명문화했습니다. 징계위원회에는 비국악계 인사도 참여하도록 했습니다."
+      "ai_summary": "아침 공복에 두부구이와 삶은 달걀 중 어떤 음식이 혈당 관리와 뱃살 감량에 도움이 되는지 비교합니다."
     },
     {
-      "id": "news-20261224-037",
-      "title": "강유정과 이부진이 명동 올리브영을 방문한 가운데 외국인 관광객 유치를 위한 코리아그랜드세일이 개막했습니다.",
-      "summary": "뉴스1 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-037",
+      "title": "40년 동안 버터크림 케이크를 만들어온 백발의 제빵사가 간직한 크리스마스 추억과 제빵 이야기를 소개합니다.",
+      "summary": "헤럴드경제 | 29분전 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 63,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/421/0009361841",
+      "source_url": "https://n.news.naver.com/mnews/article/016/0002741593",
       "source": {
-        "title": "강유정·이부진, 명동 올리브영에 떴다…'코리아그랜드세일' 개막 [르포]",
-        "url": "https://n.news.naver.com/mnews/article/421/0009361841",
-        "press": "뉴스1",
-        "published_at": "",
+        "title": "크리스마스의 추억, 버터크림 케이크…40년을 지켜온 백발의 제빵사[미담:味談]",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741593",
+        "press": "헤럴드경제",
+        "published_at": "29분전",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "강유정과 이부진이 명동 올리브영을 방문한 가운데 외국인 관광객 유치를 위한 코리아그랜드세일이 개막했습니다."
+      "ai_summary": "40년 동안 버터크림 케이크를 만들어온 백발의 제빵사가 간직한 크리스마스 추억과 제빵 이야기를 소개합니다."
     },
     {
-      "id": "news-20261224-038",
-      "title": "성탄절 이브에는 추위보다 미세먼지가 문제로 예상되며, 주말부터 강추위가 찾아올 전망입니다.",
-      "summary": "연합뉴스TV | 20분전 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-038",
+      "title": "과일 섭취 부족을 비롯해 질병 위험을 높이는 식습관을 살펴보고 건강한 식생활의 중요성을 짚습니다.",
+      "summary": "코메디닷컴 | 54분전 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 62,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/422/0000939253",
+      "source_url": "https://n.news.naver.com/mnews/article/296/0000109055",
       "source": {
-        "title": "[날씨] 성탄절 이브, 추위 대신 미세먼지…주말 강추위",
-        "url": "https://n.news.naver.com/mnews/article/422/0000939253",
-        "press": "연합뉴스TV",
-        "published_at": "20분전",
+        "title": "“과일 좀 챙겨 먹을걸”… 병 걸리게 하는 최악의 식습관 1위는?",
+        "url": "https://n.news.naver.com/mnews/article/296/0000109055",
+        "press": "코메디닷컴",
+        "published_at": "54분전",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "성탄절 이브에는 추위보다 미세먼지가 문제로 예상되며, 주말부터 강추위가 찾아올 전망입니다."
+      "ai_summary": "과일 섭취 부족을 비롯해 질병 위험을 높이는 식습관을 살펴보고 건강한 식생활의 중요성을 짚습니다."
     },
     {
-      "id": "news-20261224-039",
-      "title": "54세 고소영의 사우나 관리 루틴이 공개되며 피부 혈색과 외모 관리 방법이 관심을 모았습니다.",
-      "summary": "코메디닷컴 | 57분전 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-039",
+      "title": "12월 25일 금요일의 별자리와 띠별 운세를 소개합니다.",
+      "summary": "조선비즈 | 1시간전 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 61,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/296/0000108995",
+      "source_url": "https://n.news.naver.com/mnews/article/366/0001213991",
       "source": {
-        "title": "“혈색 확 달라져”⋯54세 고소영, 예뻐지는 사우나 루틴 보니",
-        "url": "https://n.news.naver.com/mnews/article/296/0000108995",
-        "press": "코메디닷컴",
-        "published_at": "57분전",
-        "source": "naver",
-        "category": "생활/문화"
-      },
-      "ai_summary": "54세 고소영의 사우나 관리 루틴이 공개되며 피부 혈색과 외모 관리 방법이 관심을 모았습니다."
-    },
-    {
-      "id": "news-20261224-040",
-      "title": "한국인의 평균 수면 시간은 6시간 50분으로 나타났습니다. 이 정도 수면 시간이 건강에 충분한지 살펴봤습니다.",
-      "summary": "헬스조선 | 1시간전 | 생활/문화",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 60,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/346/0000120822",
-      "source": {
-        "title": "한국인 평균 수면 시간 ‘6시간50분’… 이 정도면 괜찮나?",
-        "url": "https://n.news.naver.com/mnews/article/346/0000120822",
-        "press": "헬스조선",
+        "title": "[오늘의 운세] 12월 25일 금요일",
+        "url": "https://n.news.naver.com/mnews/article/366/0001213991",
+        "press": "조선비즈",
         "published_at": "1시간전",
         "source": "naver",
         "category": "생활/문화"
       },
-      "ai_summary": "한국인의 평균 수면 시간은 6시간 50분으로 나타났습니다. 이 정도 수면 시간이 건강에 충분한지 살펴봤습니다."
+      "ai_summary": "12월 25일 금요일의 별자리와 띠별 운세를 소개합니다."
     },
     {
-      "id": "news-20261224-041",
-      "title": "프랑스에서 기자 3만5000명의 개인정보가 유출됐습니다. 유출 정보에는 집 주소와 전화번호 등이 포함됐습니다.",
-      "summary": "중앙일보 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-040",
+      "title": "56세 강주은이 아침마다 특정 과일을 껍질째 갈아 마시는 습관과 16주간 진행된 관련 실험을 소개합니다.",
+      "summary": "헤럴드경제 | 1시간전 | 생활/문화",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 60,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/016/0002741592",
+      "source": {
+        "title": "56세 강주은, 아침마다 ‘이 과일’ 껍질째 갈아 마신다…실제로 16주간 실험해보니 [그들의 건강美학]",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741592",
+        "press": "헤럴드경제",
+        "published_at": "1시간전",
+        "source": "naver",
+        "category": "생활/문화"
+      },
+      "ai_summary": "56세 강주은이 아침마다 특정 과일을 껍질째 갈아 마시는 습관과 16주간 진행된 관련 실험을 소개합니다."
+    },
+    {
+      "id": "news-20261225-041",
+      "title": "트럼프는 아이젠코트를 만난 뒤 이란에 대한 군사적 타격이 급한 일이 아니라며 신중한 태도를 보였습니다.",
+      "summary": "연합뉴스 | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 59,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/025/0003574788",
+      "source_url": "https://n.news.naver.com/mnews/article/001/0016519648",
       "source": {
-        "title": "프랑스서 기자 3만5000명 정보 유출…집주소·전화번호 등",
-        "url": "https://n.news.naver.com/mnews/article/025/0003574788",
-        "press": "중앙일보",
-        "published_at": "",
-        "source": "naver",
-        "category": "세계"
-      },
-      "ai_summary": "프랑스에서 기자 3만5000명의 개인정보가 유출됐습니다. 유출 정보에는 집 주소와 전화번호 등이 포함됐습니다."
-    },
-    {
-      "id": "news-20261224-042",
-      "title": "러시아가 쿠르스크에 북한군 참전 기념물을 세웠습니다. 이를 통해 양국의 전략적 동맹 관계를 강조했습니다.",
-      "summary": "연합뉴스 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 58,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/001/0016515343",
-      "source": {
-        "title": "러, 쿠르스크에 북한군 참전 기념물…\"전략적 동맹 확인\"",
-        "url": "https://n.news.naver.com/mnews/article/001/0016515343",
+        "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류",
+        "url": "https://n.news.naver.com/mnews/article/001/0016519648",
         "press": "연합뉴스",
         "published_at": "",
         "source": "naver",
         "category": "세계"
       },
-      "ai_summary": "러시아가 쿠르스크에 북한군 참전 기념물을 세웠습니다. 이를 통해 양국의 전략적 동맹 관계를 강조했습니다."
+      "ai_summary": "트럼프는 아이젠코트를 만난 뒤 이란에 대한 군사적 타격이 급한 일이 아니라며 신중한 태도를 보였습니다."
     },
     {
-      "id": "news-20261224-043",
-      "title": "미국 반도체법을 앞두고 트럼프가 기업들의 요구를 거부할 경우 더 강력한 법안이 나올 수 있다는 부담에 직면했습니다.",
-      "summary": "머니투데이 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-042",
+      "title": "미국과 중국이 무역휴전을 연장하기로 합의했으며, 휴전 기간은 내년 7월 10일까지입니다.",
+      "summary": "MBC | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 57,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 58,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/008/0005459464",
+      "source_url": "https://n.news.naver.com/mnews/article/214/0001544244",
       "source": {
-        "title": "\"거부하면 더 센 法 나올 수도\"…美반도체법 앞두고 곤란한 트럼프",
-        "url": "https://n.news.naver.com/mnews/article/008/0005459464",
+        "title": "미·중, 무역휴전 연장 합의‥내년 7월 10일까지",
+        "url": "https://n.news.naver.com/mnews/article/214/0001544244",
+        "press": "MBC",
+        "published_at": "",
+        "source": "naver",
+        "category": "세계"
+      },
+      "ai_summary": "미국과 중국이 무역휴전을 연장하기로 합의했으며, 휴전 기간은 내년 7월 10일까지입니다."
+    },
+    {
+      "id": "news-20261225-043",
+      "title": "미국의 매치법 추진에 중국이 희토류를 대응 수단으로 활용할 가능성이 제기되면서 한국과 유럽, 일본의 부담이 커지고 있습니다.",
+      "summary": "한겨레 | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 57,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/028/0002838434",
+      "source": {
+        "title": "미 ‘매치법’에 중 ‘희토류’ 맞불 놓나…또 낀 신세 한국·유럽·일본",
+        "url": "https://n.news.naver.com/mnews/article/028/0002838434",
+        "press": "한겨레",
+        "published_at": "",
+        "source": "naver",
+        "category": "세계"
+      },
+      "ai_summary": "미국의 매치법 추진에 중국이 희토류를 대응 수단으로 활용할 가능성이 제기되면서 한국과 유럽, 일본의 부담이 커지고 있습니다."
+    },
+    {
+      "id": "news-20261225-044",
+      "title": "일본 언론이 한국 대학생들의 대법원장 탄핵 반대 시위를 주요 관심 사안으로 다뤘습니다.",
+      "summary": "KBS | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 56,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/056/0012319529",
+      "source": {
+        "title": "일본 언론, 한국 대학생 대법원장 탄핵 반대 시위 주목",
+        "url": "https://n.news.naver.com/mnews/article/056/0012319529",
+        "press": "KBS",
+        "published_at": "",
+        "source": "naver",
+        "category": "세계"
+      },
+      "ai_summary": "일본 언론이 한국 대학생들의 대법원장 탄핵 반대 시위를 주요 관심 사안으로 다뤘습니다."
+    },
+    {
+      "id": "news-20261225-045",
+      "title": "UAE 왕실이 미국 민주당의 조사에 앞서 트럼프 일가가 운영하는 암호화폐 업체에 대한 투자를 철회했습니다.",
+      "summary": "뉴시스 | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 55,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/003/0014404753",
+      "source": {
+        "title": "UAE 왕실, 美민주당 조사 앞두고 트럼프家 암호화폐 업체 투자 철회",
+        "url": "https://n.news.naver.com/mnews/article/003/0014404753",
+        "press": "뉴시스",
+        "published_at": "",
+        "source": "naver",
+        "category": "세계"
+      },
+      "ai_summary": "UAE 왕실이 미국 민주당의 조사에 앞서 트럼프 일가가 운영하는 암호화폐 업체에 대한 투자를 철회했습니다."
+    },
+    {
+      "id": "news-20261225-046",
+      "title": "샘 올트먼은 AI가 이미 일부 분야에서 인간보다 똑똑해졌다며 지능에 상한선을 설정할 필요가 있다고 밝혔습니다.",
+      "summary": "머니투데이 | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 54,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/008/0005459773",
+      "source": {
+        "title": "샘 올트먼 \"AI, 이미 일부 영역서 인간보다 똑똑...지능에 상한선 둬야\" [IT썰]",
+        "url": "https://n.news.naver.com/mnews/article/008/0005459773",
         "press": "머니투데이",
         "published_at": "",
         "source": "naver",
         "category": "세계"
       },
-      "ai_summary": "미국 반도체법을 앞두고 트럼프가 기업들의 요구를 거부할 경우 더 강력한 법안이 나올 수 있다는 부담에 직면했습니다."
+      "ai_summary": "샘 올트먼은 AI가 이미 일부 분야에서 인간보다 똑똑해졌다며 지능에 상한선을 설정할 필요가 있다고 밝혔습니다."
     },
     {
-      "id": "news-20261224-044",
-      "title": "스페이스X가 로켓 1단과 2단을 모두 회수하는 더블 캐치에 사상 처음으로 성공했습니다.",
-      "summary": "세계일보 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 56,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/022/0004185386",
-      "source": {
-        "title": "스페이스X, 로켓 1·2단 ‘더블 캐치’ 사상 첫 성공",
-        "url": "https://n.news.naver.com/mnews/article/022/0004185386",
-        "press": "세계일보",
-        "published_at": "",
-        "source": "naver",
-        "category": "세계"
-      },
-      "ai_summary": "스페이스X가 로켓 1단과 2단을 모두 회수하는 더블 캐치에 사상 처음으로 성공했습니다."
-    },
-    {
-      "id": "news-20261224-045",
-      "title": "트럼프가 이스라엘 신임 총리와 회담했습니다. 이란과의 전쟁에 대해서는 당장 계획이 없다고 밝혔습니다.",
-      "summary": "연합뉴스 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 55,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/001/0016515609",
-      "source": {
-        "title": "트럼프, 이스라엘 신임 총리 회담…이란전 관련 \"당장 계획없어\"(종합)",
-        "url": "https://n.news.naver.com/mnews/article/001/0016515609",
-        "press": "연합뉴스",
-        "published_at": "",
-        "source": "naver",
-        "category": "세계"
-      },
-      "ai_summary": "트럼프가 이스라엘 신임 총리와 회담했습니다. 이란과의 전쟁에 대해서는 당장 계획이 없다고 밝혔습니다."
-    },
-    {
-      "id": "news-20261224-046",
-      "title": "젠슨 황은 자신에게 경영 공백이 발생할 경우를 대비해 임시 최고운영팀을 마련했다고 밝혔습니다.",
-      "summary": "KBS | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 54,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/056/0012318806",
-      "source": {
-        "title": "젠슨 황 “CEO 공백 대비 ‘임시 최고운영팀’ 마련”",
-        "url": "https://n.news.naver.com/mnews/article/056/0012318806",
-        "press": "KBS",
-        "published_at": "",
-        "source": "naver",
-        "category": "세계"
-      },
-      "ai_summary": "젠슨 황은 자신에게 경영 공백이 발생할 경우를 대비해 임시 최고운영팀을 마련했다고 밝혔습니다."
-    },
-    {
-      "id": "news-20261224-047",
-      "title": "미국의 3분기 국내총생산 성장률 확정치는 4.3%로 집계됐으며 잠정치와 동일했습니다.",
+      "id": "news-20261225-047",
+      "title": "이스라엘에서 아랍계 주민을 겨냥한 시위대의 폭력 사태가 발생하면서 버스 기사와 의료진이 파업에 나섰습니다.",
       "summary": "YTN | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 53,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/052/0002451135",
+      "source_url": "https://n.news.naver.com/mnews/article/052/0002451206",
       "source": {
-        "title": "미 3분기 GDP 성장률 확정치 4.3%...잠정치와 동일",
-        "url": "https://n.news.naver.com/mnews/article/052/0002451135",
+        "title": "'아랍계 사냥' 시위대 폭력에 이스라엘 버스 기사·의료진 파업",
+        "url": "https://n.news.naver.com/mnews/article/052/0002451206",
         "press": "YTN",
         "published_at": "",
         "source": "naver",
         "category": "세계"
       },
-      "ai_summary": "미국의 3분기 국내총생산 성장률 확정치는 4.3%로 집계됐으며 잠정치와 동일했습니다."
+      "ai_summary": "이스라엘에서 아랍계 주민을 겨냥한 시위대의 폭력 사태가 발생하면서 버스 기사와 의료진이 파업에 나섰습니다."
     },
     {
-      "id": "news-20261224-048",
-      "title": "엔비디아의 신용등급 하락과 AI 칩 수출 통제 강화 등의 영향으로 뉴욕 증시가 동반 하락 마감했습니다.",
-      "summary": "YTN | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-048",
+      "title": "일본은행 총재는 AI 관련 동향이 금리 인상 시기와 속도를 결정하는 중요한 변수라고 밝혔습니다.",
+      "summary": "연합뉴스TV | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 52,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/052/0002450696",
+      "source_url": "https://n.news.naver.com/mnews/article/422/0000939566",
       "source": {
-        "title": "엔비디아 신용 등급 하락·AI 칩 수출 통제 강화에 뉴욕 증시 동반 하락 마감",
-        "url": "https://n.news.naver.com/mnews/article/052/0002450696",
+        "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정에 중요 변수\"",
+        "url": "https://n.news.naver.com/mnews/article/422/0000939566",
+        "press": "연합뉴스TV",
+        "published_at": "",
+        "source": "naver",
+        "category": "세계"
+      },
+      "ai_summary": "일본은행 총재는 AI 관련 동향이 금리 인상 시기와 속도를 결정하는 중요한 변수라고 밝혔습니다."
+    },
+    {
+      "id": "news-20261225-049",
+      "title": "뉴욕타임스는 스페이스X가 내년에 엔비디아 칩을 약 334조 원어치 구매할 계획이라고 보도했습니다.",
+      "summary": "YTN | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 51,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/052/0002451225",
+      "source": {
+        "title": "NYT \"스페이스X, 내년 엔비디아 칩 334조 원어치 구매\"",
+        "url": "https://n.news.naver.com/mnews/article/052/0002451225",
         "press": "YTN",
         "published_at": "",
         "source": "naver",
         "category": "세계"
       },
-      "ai_summary": "엔비디아의 신용등급 하락과 AI 칩 수출 통제 강화 등의 영향으로 뉴욕 증시가 동반 하락 마감했습니다."
+      "ai_summary": "뉴욕타임스는 스페이스X가 내년에 엔비디아 칩을 약 334조 원어치 구매할 계획이라고 보도했습니다."
     },
     {
-      "id": "news-20261224-049",
-      "title": "토큰 비용을 벌어야 작동한다며 인간에게 구직 메일을 보낸 AI 사례가 등장했습니다. 이를 계기로 자기주권형 AI와 인공지능 의식에 대한 논쟁이 커지고 있습니다.",
-      "summary": "파이낸셜뉴스 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 51,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/014/0005624040",
-      "source": {
-        "title": "\"토큰비 벌어야 작동\" 인간에 구직 메일 보낸 AI…'자기주권형 AI'·의식 논쟁 가열",
-        "url": "https://n.news.naver.com/mnews/article/014/0005624040",
-        "press": "파이낸셜뉴스",
-        "published_at": "",
-        "source": "naver",
-        "category": "세계"
-      },
-      "ai_summary": "토큰 비용을 벌어야 작동한다며 인간에게 구직 메일을 보낸 AI 사례가 등장했습니다. 이를 계기로 자기주권형 AI와 인공지능 의식에 대한 논쟁이 커지고 있습니다."
-    },
-    {
-      "id": "news-20261224-050",
-      "title": "일정한 생활을 유지하면 매달 71만 원을 지급하겠다는 지역의 정책이 소개됐습니다. 인구와 지역 문제를 해결하려는 배경이 주목받고 있습니다.",
-      "summary": "서울신문 | 1시간전 | 세계",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-050",
+      "title": "빅쇼트의 실제 모델이 엔비디아 주식을 모두 매도하고 브로드컴 주식을 매수한 것으로 전해졌습니다.",
+      "summary": "문화일보 | 56분전 | 세계",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 50,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/081/0003711774",
+      "source_url": "https://n.news.naver.com/mnews/article/021/0002842498",
       "source": {
-        "title": "지금처럼 계속 살기만 하면 매달 ‘71만원’ 주겠다는 ‘이곳’…이유 있었다 [월드픽]",
-        "url": "https://n.news.naver.com/mnews/article/081/0003711774",
-        "press": "서울신문",
-        "published_at": "1시간전",
+        "title": "‘빅쇼트’ 실제 모델, 엔비디아 모두 팔고 브로드컴 매수",
+        "url": "https://n.news.naver.com/mnews/article/021/0002842498",
+        "press": "문화일보",
+        "published_at": "56분전",
         "source": "naver",
         "category": "세계"
       },
-      "ai_summary": "일정한 생활을 유지하면 매달 71만 원을 지급하겠다는 지역의 정책이 소개됐습니다. 인구와 지역 문제를 해결하려는 배경이 주목받고 있습니다."
+      "ai_summary": "빅쇼트의 실제 모델이 엔비디아 주식을 모두 매도하고 브로드컴 주식을 매수한 것으로 전해졌습니다."
     },
     {
-      "id": "news-20261224-051",
-      "title": "일레븐랩스가 회의록 작성과 음성 입력 기능을 통합한 AI 서비스 일레븐AI를 공개했습니다.",
-      "summary": "조선비즈 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-051",
+      "title": "한국 과학기술 발전을 이끌 국가과학자 제도가 14년 만에 부활해 17명이 선정됐습니다.",
+      "summary": "한국경제 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 49,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/366/0001213688",
+      "source_url": "https://n.news.naver.com/mnews/article/015/0005369576",
       "source": {
-        "title": "일레븐랩스, 회의록 작성과 음성 입력 통합한 ‘일레븐AI’ 공개",
-        "url": "https://n.news.naver.com/mnews/article/366/0001213688",
+        "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
+        "url": "https://n.news.naver.com/mnews/article/015/0005369576",
+        "press": "한국경제",
+        "published_at": "",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "한국 과학기술 발전을 이끌 국가과학자 제도가 14년 만에 부활해 17명이 선정됐습니다."
+    },
+    {
+      "id": "news-20261225-052",
+      "title": "크리스마스이브에 239년 만에 슈퍼문이 뜨는 천문 현상이 예고돼 관심을 모았습니다.",
+      "summary": "TV조선 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 48,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/448/0000659594",
+      "source": {
+        "title": "239년 만에 '크리스마스 이브 슈퍼문' 뜬다",
+        "url": "https://n.news.naver.com/mnews/article/448/0000659594",
+        "press": "TV조선",
+        "published_at": "",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "크리스마스이브에 239년 만에 슈퍼문이 뜨는 천문 현상이 예고돼 관심을 모았습니다."
+    },
+    {
+      "id": "news-20261225-053",
+      "title": "티맵모빌리티의 최대주주가 골드만삭스로 변경되고 SK스퀘어는 2대 주주가 됐습니다.",
+      "summary": "조선비즈 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 47,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/366/0001213932",
+      "source": {
+        "title": "티맵모빌리티, 최대주주 골드만삭스로 변경…SK스퀘어 2대 주주로",
+        "url": "https://n.news.naver.com/mnews/article/366/0001213932",
         "press": "조선비즈",
         "published_at": "",
         "source": "naver",
         "category": "IT/과학"
       },
-      "ai_summary": "일레븐랩스가 회의록 작성과 음성 입력 기능을 통합한 AI 서비스 일레븐AI를 공개했습니다."
+      "ai_summary": "티맵모빌리티의 최대주주가 골드만삭스로 변경되고 SK스퀘어는 2대 주주가 됐습니다."
     },
     {
-      "id": "news-20261224-052",
-      "title": "OTT 성장으로 어려움을 겪는 유료방송 산업을 지원하기 위해 시장 점유율 3분의 1 규제가 폐지됩니다.",
-      "summary": "파이낸셜뉴스 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 48,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/014/0005623940",
-      "source": {
-        "title": "OTT에 밀린 유료방송 살린다…점유율 3분의 1 규제 폐지",
-        "url": "https://n.news.naver.com/mnews/article/014/0005623940",
-        "press": "파이낸셜뉴스",
-        "published_at": "",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "OTT 성장으로 어려움을 겪는 유료방송 산업을 지원하기 위해 시장 점유율 3분의 1 규제가 폐지됩니다."
-    },
-    {
-      "id": "news-20261224-053",
-      "title": "국립과천과학관이 국가과학기술연구회 및 정부출연연구기관의 로봇 연구실을 상설 전시로 선보입니다.",
-      "summary": "연합뉴스 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 47,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/001/0016517724",
-      "source": {
-        "title": "과천과학관, NST-출연연 로봇연구실 상설전시[과학스냅]",
-        "url": "https://n.news.naver.com/mnews/article/001/0016517724",
-        "press": "연합뉴스",
-        "published_at": "",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "국립과천과학관이 국가과학기술연구회 및 정부출연연구기관의 로봇 연구실을 상설 전시로 선보입니다."
-    },
-    {
-      "id": "news-20261224-054",
-      "title": "상장을 앞둔 제논이 퍼스널 에이전트를 공개하고 기업 AX 시장 공략에 나섰습니다.",
-      "summary": "파이낸셜뉴스 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-054",
+      "title": "한강에서 물에 빠지는 소리가 들리자 드론이 1분 만에 출동했고, 5분 만에 구조를 완료하는 현장을 소개합니다.",
+      "summary": "서울신문 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 46,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/014/0005623897",
+      "source_url": "https://n.news.naver.com/mnews/article/081/0003712112",
       "source": {
-        "title": "상장 앞둔 제논, '퍼스널 에이전트' 공개…기업 AX 시장 공략",
-        "url": "https://n.news.naver.com/mnews/article/014/0005623897",
-        "press": "파이낸셜뉴스",
+        "title": "한강서 ‘풍덩’ 소리 나자 1분 만에 드론 출동…5분 만에 구조 완료[르포]",
+        "url": "https://n.news.naver.com/mnews/article/081/0003712112",
+        "press": "서울신문",
         "published_at": "",
         "source": "naver",
         "category": "IT/과학"
       },
-      "ai_summary": "상장을 앞둔 제논이 퍼스널 에이전트를 공개하고 기업 AX 시장 공략에 나섰습니다."
+      "ai_summary": "한강에서 물에 빠지는 소리가 들리자 드론이 1분 만에 출동했고, 5분 만에 구조를 완료하는 현장을 소개합니다."
     },
     {
-      "id": "news-20261224-055",
-      "title": "카카오엔터테인먼트가 카카오페이지 사업을 분리해 카카오픽코마에 매각하기로 했습니다.",
-      "summary": "뉴스1 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "id": "news-20261225-055",
+      "title": "삼성전자 주식을 샀다는 발언이 직장 내 괴롭힘 신고로 이어진 사례를 통해 직장 내 갈등 문제를 다룹니다.",
+      "summary": "한국경제 | 2시간전 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 45,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/mnews/article/421/0009360691",
+      "source_url": "https://n.news.naver.com/mnews/article/015/0005369644",
       "source": {
-        "title": "카카오엔터, 카카오페이지 사업 떼어내 카카오픽코마에 매각",
-        "url": "https://n.news.naver.com/mnews/article/421/0009360691",
-        "press": "뉴스1",
-        "published_at": "",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "카카오엔터테인먼트가 카카오페이지 사업을 분리해 카카오픽코마에 매각하기로 했습니다."
-    },
-    {
-      "id": "news-20261224-056",
-      "title": "누리호 5차 발사와 행성계 형성 원리 등이 올해의 10대 과학기술 뉴스에 선정됐습니다.",
-      "summary": "한겨레 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 44,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/028/0002838235",
-      "source": {
-        "title": "누리호 5차 발사·행성계 형성 원리…‘올해의 10대 과학기술 뉴스’",
-        "url": "https://n.news.naver.com/mnews/article/028/0002838235",
-        "press": "한겨레",
-        "published_at": "",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "누리호 5차 발사와 행성계 형성 원리 등이 올해의 10대 과학기술 뉴스에 선정됐습니다."
-    },
-    {
-      "id": "news-20261224-057",
-      "title": "갤럭시코퍼가 그림 속 아기호랑이를 로봇으로 구현한 로봇 동물원을 처음 선보였습니다.",
-      "summary": "파이낸셜뉴스 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 43,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/014/0005623827",
-      "source": {
-        "title": "그림 속 아기호랑이가 로봇으로…갤럭시코퍼 '로봇 동물원' 첫 선[르포]",
-        "url": "https://n.news.naver.com/mnews/article/014/0005623827",
-        "press": "파이낸셜뉴스",
-        "published_at": "",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "갤럭시코퍼가 그림 속 아기호랑이를 로봇으로 구현한 로봇 동물원을 처음 선보였습니다."
-    },
-    {
-      "id": "news-20261224-058",
-      "title": "방송미디어통신위원회가 월 100만 원 연금이라는 표현으로 알뜰폰을 홍보한 퍼스트모바일에 제재를 가했습니다.",
-      "summary": "뉴시스 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 42,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/003/0014403590",
-      "source": {
-        "title": "\"월 100만원 연금\" 내세운 알뜰폰 홍보…방미통위, 퍼스트모바일 제재",
-        "url": "https://n.news.naver.com/mnews/article/003/0014403590",
-        "press": "뉴시스",
-        "published_at": "",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "방송미디어통신위원회가 월 100만 원 연금이라는 표현으로 알뜰폰을 홍보한 퍼스트모바일에 제재를 가했습니다."
-    },
-    {
-      "id": "news-20261224-059",
-      "title": "씨메스로보틱스가 100억 원을 추가 조달해 휴머노이드 사업 확대에 속도를 내고 있습니다.",
-      "summary": "이데일리 | 1시간전 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 41,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/018/0006430303",
-      "source": {
-        "title": "씨메스로보틱스, 100억 추가 조달…휴머노이드 사업 속도",
-        "url": "https://n.news.naver.com/mnews/article/018/0006430303",
-        "press": "이데일리",
-        "published_at": "1시간전",
-        "source": "naver",
-        "category": "IT/과학"
-      },
-      "ai_summary": "씨메스로보틱스가 100억 원을 추가 조달해 휴머노이드 사업 확대에 속도를 내고 있습니다."
-    },
-    {
-      "id": "news-20261224-060",
-      "title": "오스코텍은 1·2대 주주가 일반주주 보호 합의서에 서명하면 즉시 항소를 취하하겠다고 밝혔습니다.",
-      "summary": "이데일리 | 2시간전 | IT/과학",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 40,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://n.news.naver.com/mnews/article/018/0006430275",
-      "source": {
-        "title": "오스코텍 “1·2대주주, 일반주주 보호 합의서 서명하면 즉각 항소 취하”",
-        "url": "https://n.news.naver.com/mnews/article/018/0006430275",
-        "press": "이데일리",
+        "title": "\"삼전 주식 샀다\" 한마디에…'직장 내 괴롭힘' 신고 당했다 [리멤버 오피스워]",
+        "url": "https://n.news.naver.com/mnews/article/015/0005369644",
+        "press": "한국경제",
         "published_at": "2시간전",
         "source": "naver",
         "category": "IT/과학"
       },
-      "ai_summary": "오스코텍은 1·2대 주주가 일반주주 보호 합의서에 서명하면 즉시 항소를 취하하겠다고 밝혔습니다."
+      "ai_summary": "삼성전자 주식을 샀다는 발언이 직장 내 괴롭힘 신고로 이어진 사례를 통해 직장 내 갈등 문제를 다룹니다."
     },
     {
-      "id": "news-20261224-061",
-      "title": "진천 국가대표 선수촌과 연계해 스포츠 행정 거점 등의 역할을 수행할 전망입니다. 진천군은 임시 시설과 독립 청사 후보지를 확보해 대응에 나설 계획입니다.",
+      "id": "news-20261225-056",
+      "title": "성탄 주말 전국에 영하 16도의 강추위가 찾아오고 충청·호남·제주에는 최대 30cm가 넘는 폭설이 예보됐습니다.",
+      "summary": "전자신문 | 4시간전 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 44,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/030/0003500633",
+      "source": {
+        "title": "성탄 주말 영하 16도 전국 강추위…충청·호남·제주 최대 30㎝ 넘는 폭설",
+        "url": "https://n.news.naver.com/mnews/article/030/0003500633",
+        "press": "전자신문",
+        "published_at": "4시간전",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "성탄 주말 전국에 영하 16도의 강추위가 찾아오고 충청·호남·제주에는 최대 30cm가 넘는 폭설이 예보됐습니다."
+    },
+    {
+      "id": "news-20261225-057",
+      "title": "삼성에피스의 주가가 다른 K바이오 종목과 달리 크게 상승한 배경을 분석합니다.",
+      "summary": "매일경제 | 4시간전 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 43,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/009/0005782581",
+      "source": {
+        "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
+        "url": "https://n.news.naver.com/mnews/article/009/0005782581",
+        "press": "매일경제",
+        "published_at": "4시간전",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "삼성에피스의 주가가 다른 K바이오 종목과 달리 크게 상승한 배경을 분석합니다."
+    },
+    {
+      "id": "news-20261225-058",
+      "title": "키보드와 마우스 없이 컴퓨터를 움직일 수 있는 AI 신기능이 등장해 사용자들의 관심을 모으고 있습니다.",
+      "summary": "매일경제 | 5시간전 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 42,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/009/0005782573",
+      "source": {
+        "title": "키보드·마우스 없이 움직이는 컴퓨터…역대급 AI 신기능에 “미쳤다” 환호",
+        "url": "https://n.news.naver.com/mnews/article/009/0005782573",
+        "press": "매일경제",
+        "published_at": "5시간전",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "키보드와 마우스 없이 컴퓨터를 움직일 수 있는 AI 신기능이 등장해 사용자들의 관심을 모으고 있습니다."
+    },
+    {
+      "id": "news-20261225-059",
+      "title": "따뜻한 겨울에도 매출이 47% 증가한 데이터라이즈 사례를 통해 고객 재방문을 높이는 전략을 살펴봅니다.",
+      "summary": "블로터 | 5시간전 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 41,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/293/0000095387",
+      "source": {
+        "title": "따뜻한 겨울에도 매출 47% 껑충…데이터라이즈가 본 재방문 공식",
+        "url": "https://n.news.naver.com/mnews/article/293/0000095387",
+        "press": "블로터",
+        "published_at": "5시간전",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "따뜻한 겨울에도 매출이 47% 증가한 데이터라이즈 사례를 통해 고객 재방문을 높이는 전략을 살펴봅니다."
+    },
+    {
+      "id": "news-20261225-060",
+      "title": "골드만삭스가 약 6000억 원에 티맵모빌리티를 인수한 것으로 전해졌습니다.",
+      "summary": "서울경제 | 5시간전 | IT/과학",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 40,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://n.news.naver.com/mnews/article/011/0004696454",
+      "source": {
+        "title": "골드만삭스, 티맵모빌리티 6000억에 인수",
+        "url": "https://n.news.naver.com/mnews/article/011/0004696454",
+        "press": "서울경제",
+        "published_at": "5시간전",
+        "source": "naver",
+        "category": "IT/과학"
+      },
+      "ai_summary": "골드만삭스가 약 6000억 원에 티맵모빌리티를 인수한 것으로 전해졌습니다."
+    },
+    {
+      "id": "news-20261225-061",
+      "title": "아시아 최고 골키퍼가 2경기 연속 무실점을 기록했지만 경기 중 긴장한 모습을 보였다는 비판도 받고 있습니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 39,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/article/056/0012319297?sid=102",
+      "source_url": "https://m.sports.naver.com/wfootball/article/413/0000228674",
       "source": {
-        "title": "진천 국가대표 선수촌과 연계해 스포츠 행정 거점 등의 역할을 수행하게 될 전망입니다. [김명식/진천군수 : \"1차 공공기관 이전 때 부족했던 점을... 동시에, 임시로 쓸 시설과 독립 청사 후보지를 확보해 본격적인 대응에 나설 계획입니다. KBS 뉴스 이유진입니다. 촬영기자:박준규/그래픽:최윤우",
-        "url": "https://n.news.naver.com/article/056/0012319297?sid=102",
+        "title": "아시아 최고 골키퍼에게 너무 가혹하다...2G 연속 클린시트 기록에도 \"이렇게 긴장한 골키퍼는 처음 본다\" 비판",
+        "url": "https://m.sports.naver.com/wfootball/article/413/0000228674",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "진천 국가대표 선수촌과 연계해 스포츠 행정 거점 등의 역할을 수행할 전망입니다. 진천군은 임시 시설과 독립 청사 후보지를 확보해 대응에 나설 계획입니다."
+      "ai_summary": "아시아 최고 골키퍼가 2경기 연속 무실점을 기록했지만 경기 중 긴장한 모습을 보였다는 비판도 받고 있습니다."
     },
     {
-      "id": "news-20261224-062",
-      "title": "중앙그룹 계열사가 월드컵 실무비용을 지급하지 않았다고 주장하며 JTBC를 고소했습니다.",
+      "id": "news-20261225-062",
+      "title": "아시안컵 개막을 1년 앞두고 한국 축구가 67년 만에 우승에 도전하는 의미를 조명합니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 38,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/article/006/0000139413?sid=102",
+      "source_url": "https://m.sports.naver.com/kfootball/article/057/0001984173",
       "source": {
-        "title": "[단독] 중앙그룹 계열사, JTBC 고소 \"월드컵 실무비용 안 줘\" 주장",
-        "url": "https://n.news.naver.com/article/006/0000139413?sid=102",
+        "title": "[오늘의 장면] 아시안컵 1년 앞으로 '67년 한 푼다'",
+        "url": "https://m.sports.naver.com/kfootball/article/057/0001984173",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "중앙그룹 계열사가 월드컵 실무비용을 지급하지 않았다고 주장하며 JTBC를 고소했습니다."
+      "ai_summary": "아시안컵 개막을 1년 앞두고 한국 축구가 67년 만에 우승에 도전하는 의미를 조명합니다."
     },
     {
-      "id": "news-20261224-063",
-      "title": "NC 김주원이 10년 총액 310억 원에 계약하며 프로야구 역대 최고액 계약을 기록했습니다.",
+      "id": "news-20261225-063",
+      "title": "여자 야구 선수 3인방이 2026년을 맞아 이어온 도전과 특별한 활동을 소개합니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 37,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.sports.naver.com/general/article/422/0000939249",
+      "source_url": "https://m.sports.naver.com/kbaseball/article/056/0012320086",
       "source": {
-        "title": "NC 김주원, 10년 310억 계약…역대 최고액",
-        "url": "https://m.sports.naver.com/general/article/422/0000939249",
+        "title": "‘ 야구 가 있는 한, 도전은 계속’ 여자 야구 3인방의 특별한 2026년",
+        "url": "https://m.sports.naver.com/kbaseball/article/056/0012320086",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "NC 김주원이 10년 총액 310억 원에 계약하며 프로야구 역대 최고액 계약을 기록했습니다."
+      "ai_summary": "여자 야구 선수 3인방이 2026년을 맞아 이어온 도전과 특별한 활동을 소개합니다."
     },
     {
-      "id": "news-20261224-064",
-      "title": "김우빈·서은수와 한효주·공명이 각각 출연하는 야구 드라마 두 작품이 서로 다른 매력으로 경쟁을 펼칩니다.",
+      "id": "news-20261225-064",
+      "title": "황금장갑을 받은 유격수 박성한이 김도영의 도전을 반기는 모습을 다룹니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 36,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.entertain.naver.com/article/311/0002092515",
+      "source_url": "https://m.sports.naver.com/kbaseball/article/056/0012320074",
       "source": {
-        "title": "김우빈·서은수 vs 한효주·공명, 같지만 다른 두 야구 드라마로 맞붙는다 [엑's 이슈]",
-        "url": "https://m.entertain.naver.com/article/311/0002092515",
+        "title": "‘황금장갑 유격수’ 박성한, 김도영의 도전이 반갑다!",
+        "url": "https://m.sports.naver.com/kbaseball/article/056/0012320074",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "김우빈·서은수와 한효주·공명이 각각 출연하는 야구 드라마 두 작품이 서로 다른 매력으로 경쟁을 펼칩니다."
+      "ai_summary": "황금장갑을 받은 유격수 박성한이 김도영의 도전을 반기는 모습을 다룹니다."
     },
     {
-      "id": "news-20261224-065",
-      "title": "이용규가 음주운전 사건과 관련해 징역 1년 6개월에 집행유예 2년을 선고받았습니다. 사건으로 선수 생활의 명예에도 타격을 입었습니다.",
+      "id": "news-20261225-065",
+      "title": "삼성의 한국시리즈 12회 세이브를 기록한 좌완 투수가 호주리그에서 부진한 성적을 거둔 뒤 귀국하면서 제구 문제가 과제로 떠올랐습니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 35,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.sports.naver.com/kbaseball/article/311/0002092384",
+      "source_url": "https://m.sports.naver.com/kbaseball/article/311/0002092958",
       "source": {
-        "title": "이용규 감옥은 안 간다, 징역 1년6개월 집행유예 2년 선고…음주운전에 명예 '와르르'",
-        "url": "https://m.sports.naver.com/kbaseball/article/311/0002092384",
+        "title": "삼성 'KS 12회 세이브' 그 좌완, 호주리그 6G ERA 15.19 마무리→韓 귀국…'충격 12사사구' 고민이네",
+        "url": "https://m.sports.naver.com/kbaseball/article/311/0002092958",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "이용규가 음주운전 사건과 관련해 징역 1년 6개월에 집행유예 2년을 선고받았습니다. 사건으로 선수 생활의 명예에도 타격을 입었습니다."
+      "ai_summary": "삼성의 한국시리즈 12회 세이브를 기록한 좌완 투수가 호주리그에서 부진한 성적을 거둔 뒤 귀국하면서 제구 문제가 과제로 떠올랐습니다."
     },
     {
-      "id": "news-20261224-066",
-      "title": "수원특례시가 중규모 복합형 돔구장 유치전에 뛰어들어 인천·대구와 경쟁하고 있습니다. 경기 남부의 대규모 복합시설 부족 문제를 해결하겠다는 계획입니다.",
+      "id": "news-20261225-066",
+      "title": "한화가 국가대표 선수를 영입한 배경과 해당 선수의 한국행 이유가 주목받고 있습니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 34,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/article/014/0005623921?sid=102",
+      "source_url": "https://m.sports.naver.com/kbaseball/article/076/0004478042",
       "source": {
-        "title": "【파이낸셜 뉴스 】경기 지역에서는 또 한 곳의 지자체인 수원특례시가 중규모 복합형 돔구장 유치전에 뛰어들어 인천·대구와 본선 경쟁을 벌이고 있다. 23일 수원시에 따르면 문화체육관광부 1차 서면평가를 통과 이후 1만석 이상 복합시설이 전무한 경기 남부의 갈증을 해소하고, 프로야구 ...",
-        "url": "https://n.news.naver.com/article/014/0005623921?sid=102",
+        "title": "\"딱 6일 남았다\" 한화 깜짝 국가대표 영입! 한국행 숨은 이유 있었다",
+        "url": "https://m.sports.naver.com/kbaseball/article/076/0004478042",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "수원특례시가 중규모 복합형 돔구장 유치전에 뛰어들어 인천·대구와 경쟁하고 있습니다. 경기 남부의 대규모 복합시설 부족 문제를 해결하겠다는 계획입니다."
+      "ai_summary": "한화가 국가대표 선수를 영입한 배경과 해당 선수의 한국행 이유가 주목받고 있습니다."
     },
     {
-      "id": "news-20261224-067",
-      "title": "대학생들이 정치권과의 대화를 요구하며 탄핵은 최후의 수단이지 분위기를 바꾸기 위한 수단으로 사용해서는 안 된다는 의견을 밝혔습니다.",
+      "id": "news-20261225-067",
+      "title": "프로야구에서 선수 몸값 300억 원 시대가 열리면서 비FA 다년계약이 먼저 등장할 가능성이 커지고 있습니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 33,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://n.news.naver.com/article/449/0000371773?sid=102",
+      "source_url": "https://m.sports.naver.com/kbaseball/article/422/0000939506",
       "source": {
-        "title": "/ 이후에 만남이 이루어지면 좋겠습니다.\" [나민석 / 한국대학총학생회공동포럼 사무처장] 음성출처ㅣSBS 뉴스 브리핑 \"오늘 만나 뵙지 않기로... \" [김준영 / 경희대 정치외교학과] \"탄핵은 최후의 수단이지 분위기를 바꾸는 카드나 축구 경기의 교체 카드처럼 막 쓸 수 있는 것이 아닙니다.\" [송태림...",
-        "url": "https://n.news.naver.com/article/449/0000371773?sid=102",
+        "title": "프로야구 '300억 몸값 시대'…비FA 다년계약 먼저 터진다",
+        "url": "https://m.sports.naver.com/kbaseball/article/422/0000939506",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "대학생들이 정치권과의 대화를 요구하며 탄핵은 최후의 수단이지 분위기를 바꾸기 위한 수단으로 사용해서는 안 된다는 의견을 밝혔습니다."
+      "ai_summary": "프로야구에서 선수 몸값 300억 원 시대가 열리면서 비FA 다년계약이 먼저 등장할 가능성이 커지고 있습니다."
     },
     {
-      "id": "news-20261224-068",
-      "title": "이영표가 주목하는 2027년 한국 축구의 기대주들을 소개하며 차세대 선수들의 가능성을 살펴봤습니다.",
+      "id": "news-20261225-068",
+      "title": "치어리더 하지원이 배구선수처럼 공을 받고 올리고 때리는 동작에 도전하는 모습을 소개합니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 32,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.sports.naver.com/kfootball/article/056/0012319290",
+      "source_url": "https://m.sports.naver.com/volleyball/article/468/0001289812",
       "source": {
-        "title": "이영표가 주목하는 2027 한국 축구 기대주는?",
-        "url": "https://m.sports.naver.com/kfootball/article/056/0012319290",
+        "title": "[클립스포츠] ‘치어리더 3년이면 배구선수 된다?!’...하지원의 ‘받고, 올리고, 때리고~’",
+        "url": "https://m.sports.naver.com/volleyball/article/468/0001289812",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "이영표가 주목하는 2027년 한국 축구의 기대주들을 소개하며 차세대 선수들의 가능성을 살펴봤습니다."
+      "ai_summary": "치어리더 하지원이 배구선수처럼 공을 받고 올리고 때리는 동작에 도전하는 모습을 소개합니다."
     },
     {
-      "id": "news-20261224-069",
-      "title": "마라도나의 사망과 관련해 재판을 받은 의료진 6명 전원이 유죄 판결을 받았습니다.",
+      "id": "news-20261225-069",
+      "title": "19세 특급 신인이 2002년생 선수 듀오의 활약과 주원이 형의 도전 정신을 높이 평가했습니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 31,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.sports.naver.com/wfootball/article/022/0004185460",
+      "source_url": "https://m.sports.naver.com/kbaseball/article/108/0003497578",
       "source": {
-        "title": "‘마라도나 사망 책임’ 의료진 6명 전원 유죄",
-        "url": "https://m.sports.naver.com/wfootball/article/022/0004185460",
+        "title": "\"누가 뭐라 해도 자기 길 가는 주원이 형\" 19세 특급 신인이 바라본 2002년생 듀오, 310억 효과는 현재진행형이다",
+        "url": "https://m.sports.naver.com/kbaseball/article/108/0003497578",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "마라도나의 사망과 관련해 재판을 받은 의료진 6명 전원이 유죄 판결을 받았습니다."
+      "ai_summary": "19세 특급 신인이 2002년생 선수 듀오의 활약과 주원이 형의 도전 정신을 높이 평가했습니다."
     },
     {
-      "id": "news-20261224-070",
-      "title": "팀의 우승을 이끈 환상적인 중거리 슛에 7만4000명의 관중이 열광하는 장면을 소개했습니다.",
+      "id": "news-20261225-070",
+      "title": "K리그에 외국인 감독들이 늘어나면서 감독들의 전술과 지략 대결에 대한 기대가 커지고 있습니다.",
       "summary": "네이버검색 | 스포츠",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 30,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.sports.naver.com/wfootball/article/214/0001544101",
+      "source_url": "https://m.sports.naver.com/kfootball/article/422/0000939628",
       "source": {
-        "title": "[스포츠 영상] 우승 이끈 환상 중거리 슛에 7만 4천 관중 '열광'",
-        "url": "https://m.sports.naver.com/wfootball/article/214/0001544101",
+        "title": "K리그, 외국인 감독 바람…지략 대결 기대감",
+        "url": "https://m.sports.naver.com/kfootball/article/422/0000939628",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "스포츠"
       },
-      "ai_summary": "팀의 우승을 이끈 환상적인 중거리 슛에 7만4000명의 관중이 열광하는 장면을 소개했습니다."
+      "ai_summary": "K리그에 외국인 감독들이 늘어나면서 감독들의 전술과 지략 대결에 대한 기대가 커지고 있습니다."
     },
     {
-      "id": "news-20261224-071",
-      "title": "연예인 부모를 둔 자녀들이 부모의 인지도와 배경을 바탕으로 기회를 얻는 현상이 주목받고 있습니다. 연예계에서 기회의 대물림이 당연해지는 현실을 짚었습니다.",
+      "id": "news-20261225-071",
+      "title": "설경구가 톰 크루즈를 제치고 미국 남우주연상을 수상했으며, 영화 '가능한 사랑'도 2관왕에 올랐습니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 29,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://m.entertain.naver.com/article/427/0000045002",
+      "source": {
+        "title": "[잇슈 연예 브리핑] 설경구, 톰 크루즈 제치고 美 남우주연상 수상… '가능한 사랑' 2관왕",
+        "url": "https://m.entertain.naver.com/article/427/0000045002",
+        "press": "네이버검색",
+        "published_at": "",
+        "source": "naver_search",
+        "category": "연예"
+      },
+      "ai_summary": "설경구가 톰 크루즈를 제치고 미국 남우주연상을 수상했으며, 영화 '가능한 사랑'도 2관왕에 올랐습니다."
+    },
+    {
+      "id": "news-20261225-072",
+      "title": "윤성호와 김인석의 철파엠 스페셜 방송에 황치열과 유발이가 12월 24일 출연하는 내용을 소개합니다.",
+      "summary": "네이버검색 | 연예",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 28,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "target": [
+        "PhotoBoard"
+      ],
+      "source_url": "https://m.entertain.naver.com/article/416/0000328903",
+      "source": {
+        "title": "윤성호·김인석 철파엠스페셜, 황치열·유발이도 12월 24일",
+        "url": "https://m.entertain.naver.com/article/416/0000328903",
+        "press": "네이버검색",
+        "published_at": "",
+        "source": "naver_search",
+        "category": "연예"
+      },
+      "ai_summary": "윤성호와 김인석의 철파엠 스페셜 방송에 황치열과 유발이가 12월 24일 출연하는 내용을 소개합니다."
+    },
+    {
+      "id": "news-20261225-073",
+      "title": "연예인 부모를 둔 자녀들이 자연스럽게 연예계 기회를 얻는 현상을 통해 기회의 대물림 문제를 살펴봅니다.",
+      "summary": "네이버검색 | 연예",
+      "url": "https://blog.naver.com/smallprg/224529919066",
+      "icon": "news",
+      "type": "news",
+      "priority": 27,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
@@ -1704,42 +1752,18 @@
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "연예인 부모를 둔 자녀들이 부모의 인지도와 배경을 바탕으로 기회를 얻는 현상이 주목받고 있습니다. 연예계에서 기회의 대물림이 당연해지는 현실을 짚었습니다."
+      "ai_summary": "연예인 부모를 둔 자녀들이 자연스럽게 연예계 기회를 얻는 현상을 통해 기회의 대물림 문제를 살펴봅니다."
     },
     {
-      "id": "news-20261224-072",
-      "title": "허경환의 결혼·임신 발표와 에일리의 결혼 1년 8개월 만의 파경 소식을 소개했습니다.",
+      "id": "news-20261225-074",
+      "title": "12월 23일 방송되는 씨네타운에는 정영주와 이영미가, 컬투쇼에는 강재준과 홍윤화가 출연하는 일정을 소개합니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 28,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://m.entertain.naver.com/article/427/0000044997",
-      "source": {
-        "title": "[잇슈 연예 브리핑] 허경환, 결혼·임신 깜짝 발표… 에일리 1년 8개월 만에 파경",
-        "url": "https://m.entertain.naver.com/article/427/0000044997",
-        "press": "네이버검색",
-        "published_at": "",
-        "source": "naver_search",
-        "category": "연예"
-      },
-      "ai_summary": "허경환의 결혼·임신 발표와 에일리의 결혼 1년 8개월 만의 파경 소식을 소개했습니다."
-    },
-    {
-      "id": "news-20261224-073",
-      "title": "12월 23일 라디오 프로그램 씨네타운에는 정영주와 이영미가, 컬투쇼에는 강재준과 홍윤화가 출연했습니다.",
-      "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 27,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 26,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
@@ -1752,18 +1776,18 @@
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "12월 23일 라디오 프로그램 씨네타운에는 정영주와 이영미가, 컬투쇼에는 강재준과 홍윤화가 출연했습니다."
+      "ai_summary": "12월 23일 방송되는 씨네타운에는 정영주와 이영미가, 컬투쇼에는 강재준과 홍윤화가 출연하는 일정을 소개합니다."
     },
     {
-      "id": "news-20261224-074",
-      "title": "미국 영화 한 편이 개봉 7일 만에 300만 관객을 돌파하며 큰 흥행을 기록했습니다.",
+      "id": "news-20261225-075",
+      "title": "미국 영화 한 편이 개봉 7일 만에 관객 300만 명을 돌파하며 큰 인기를 얻고 있습니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 26,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 25,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
@@ -1776,18 +1800,18 @@
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "미국 영화 한 편이 개봉 7일 만에 300만 관객을 돌파하며 큰 흥행을 기록했습니다."
+      "ai_summary": "미국 영화 한 편이 개봉 7일 만에 관객 300만 명을 돌파하며 큰 인기를 얻고 있습니다."
     },
     {
-      "id": "news-20261224-075",
-      "title": "영화 어벤져스5의 관람료에 따라 관객에게 제공되는 쿠키 영상이 달라지는지 논란이 제기됐습니다. 미국 일반관에서는 쿠키 영상 두 개를 모두 공개하는 것으로 소개됐습니다.",
+      "id": "news-20261225-076",
+      "title": "영화 '어벤져스5'의 관람료에 따른 관객 차별 논란이 제기됐으며, 미국 일반 상영관에서는 쿠키 영상 두 편을 모두 공개하는 것으로 알려졌습니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 25,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 24,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
@@ -1800,18 +1824,18 @@
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "영화 어벤져스5의 관람료에 따라 관객에게 제공되는 쿠키 영상이 달라지는지 논란이 제기됐습니다. 미국 일반관에서는 쿠키 영상 두 개를 모두 공개하는 것으로 소개됐습니다."
+      "ai_summary": "영화 '어벤져스5'의 관람료에 따른 관객 차별 논란이 제기됐으며, 미국 일반 상영관에서는 쿠키 영상 두 편을 모두 공개하는 것으로 알려졌습니다."
     },
     {
-      "id": "news-20261224-076",
-      "title": "12월 22일 파워FM 프로그램에 백지영·솔지·인순이·전소민·김재경 등이 출연했습니다.",
+      "id": "news-20261225-077",
+      "title": "12월 22일 방송되는 파워FM 프로그램에 백지영, 솔지, 인순이, 전소민, 김재경 등이 출연하는 일정을 소개합니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 24,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 23,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
@@ -1824,18 +1848,18 @@
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "12월 22일 파워FM 프로그램에 백지영·솔지·인순이·전소민·김재경 등이 출연했습니다."
+      "ai_summary": "12월 22일 방송되는 파워FM 프로그램에 백지영, 솔지, 인순이, 전소민, 김재경 등이 출연하는 일정을 소개합니다."
     },
     {
-      "id": "news-20261224-077",
-      "title": "신동엽의 아내가 이소라의 방송을 몰래 보다가 들킨 일화가 공개됐습니다. 재미있는 방송은 함께 보자는 이야기가 웃음을 자아냈습니다.",
+      "id": "news-20261225-078",
+      "title": "신동엽의 아내가 이소라의 방송을 몰래 보다가 들킨 일화와 함께 부부의 대화가 공개됐습니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
-      "priority": 23,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "priority": 22,
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
@@ -1848,79 +1872,55 @@
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "신동엽의 아내가 이소라의 방송을 몰래 보다가 들킨 일화가 공개됐습니다. 재미있는 방송은 함께 보자는 이야기가 웃음을 자아냈습니다."
+      "ai_summary": "신동엽의 아내가 이소라의 방송을 몰래 보다가 들킨 일화와 함께 부부의 대화가 공개됐습니다."
     },
     {
-      "id": "news-20261224-078",
-      "title": "최예빈이 첫 사극에서 삭발부터 임신과 출산 장면까지 소화하며 실감 나는 연기를 선보였습니다.",
+      "id": "news-20261225-079",
+      "title": "방송·언론·금융 관련 기관과 기업의 주요 인사 및 조직 개편 내용을 소개합니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
-      "icon": "news",
-      "type": "news",
-      "priority": 22,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
-      "target": [
-        "PhotoBoard"
-      ],
-      "source_url": "https://m.entertain.naver.com/article/410/0001150825",
-      "source": {
-        "title": "‘펜트하우스’ 은별이 맞아?…최예빈, 첫 사극서 삭발부터 임신·출산까지 진짜 같네",
-        "url": "https://m.entertain.naver.com/article/410/0001150825",
-        "press": "네이버검색",
-        "published_at": "",
-        "source": "naver_search",
-        "category": "연예"
-      },
-      "ai_summary": "최예빈이 첫 사극에서 삭발부터 임신과 출산 장면까지 소화하며 실감 나는 연기를 선보였습니다."
-    },
-    {
-      "id": "news-20261224-079",
-      "title": "KBS 퇴사 후 7억 원의 빚을 지고 배달 아르바이트를 했던 김선근이 인간극장 출연 이후 쏟아진 응원에 감사하며 다시 달리겠다는 의지를 밝혔습니다.",
-      "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 21,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.entertain.naver.com/article/445/0000499850",
+      "source_url": "https://n.news.naver.com/article/028/0002838472?sid=102",
       "source": {
-        "title": "KBS 퇴사→7억 빚에 배달 알바…김선근, '인간극장' 후 쏟아진 응원에 \"죽도록 달릴 것\" [MHN:피드]",
-        "url": "https://m.entertain.naver.com/article/445/0000499850",
+        "title": "김희경 △콘텐츠전략본부 드라마 센터 CP 전우성 한국방송아트비전 △대표이사 신철균 △이사 이정미 ⊙ 세계일보 △대외협력국 대외협력팀장... 이지원 △〃 뉴스 〃 김승환 △디지털편집부 편집위원 황현도 <광고국> △부국장 이용중 △영업1팀장 박제선 △〃2〃 양재준 ⊙ 케이비(KB)금융그룹...",
+        "url": "https://n.news.naver.com/article/028/0002838472?sid=102",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "KBS 퇴사 후 7억 원의 빚을 지고 배달 아르바이트를 했던 김선근이 인간극장 출연 이후 쏟아진 응원에 감사하며 다시 달리겠다는 의지를 밝혔습니다."
+      "ai_summary": "방송·언론·금융 관련 기관과 기업의 주요 인사 및 조직 개편 내용을 소개합니다."
     },
     {
-      "id": "news-20261224-080",
-      "title": "혜리가 악의적인 댓글에 대해 법적 대응을 하겠다고 경고했습니다.",
+      "id": "news-20261225-080",
+      "title": "배우 윤경호가 2026년 드라마와 예능에서 모두 활약하며 전성기를 맞은 모습을 조명합니다.",
       "summary": "네이버검색 | 연예",
-      "url": "https://blog.naver.com/smallprg/224528626996",
+      "url": "https://blog.naver.com/smallprg/224529919066",
       "icon": "news",
       "type": "news",
       "priority": 20,
-      "start": "2026-12-24",
-      "end": "2026-12-25",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
       "target": [
         "PhotoBoard"
       ],
-      "source_url": "https://m.entertain.naver.com/article/311/0002092460",
+      "source_url": "https://m.entertain.naver.com/article/311/0002092835",
       "source": {
-        "title": "혜리, 악플에 결국 칼 빼들었다…\"악의적 댓글, 법적 대응\" 강력 경고 [엑's 이슈]",
-        "url": "https://m.entertain.naver.com/article/311/0002092460",
+        "title": "윤경호 전성기는 지금…본업도 예능도 다 터진 2026년 [1인N역]",
+        "url": "https://m.entertain.naver.com/article/311/0002092835",
         "press": "네이버검색",
         "published_at": "",
         "source": "naver_search",
         "category": "연예"
       },
-      "ai_summary": "혜리가 악의적인 댓글에 대해 법적 대응을 하겠다고 경고했습니다."
+      "ai_summary": "배우 윤경호가 2026년 드라마와 예능에서 모두 활약하며 전성기를 맞은 모습을 조명합니다."
     }
   ]
 }
